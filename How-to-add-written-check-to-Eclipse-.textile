@@ -5,8 +5,8 @@
 4. Save checkstyle plugin folder for backup.
 5. Replace exist file  <b>checkstyle-all-5.1.java </b> with your new file.
 6. Go to  <b>./com/puppycrawl/tools/checkstyle/checks/*need_directory*/ </b> and open:
-	<code>checkstyle-metadata.properties 
-	checkstyle-metadata.xml</code>
+	<code>checkstyle-metadata.properties </code>
+	<code>checkstyle-metadata.xml</code>
 7. Then add your information about written check. 
 8. Restart Eclipse.
 9. Configure CheckStyle in <b>Eclipse.</b>
