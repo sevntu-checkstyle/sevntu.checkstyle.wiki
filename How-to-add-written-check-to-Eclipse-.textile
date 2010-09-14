@@ -9,4 +9,4 @@
 	checkstyle-metadata.xml
 7. Then add your information about written check. 
 8. Restart Eclipse.
-9. Configure CheckStyle in Eclipse.
+9. Configure CheckStyle in <b>Eclipse.</b>
