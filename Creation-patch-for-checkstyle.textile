@@ -1,0 +1,37 @@
+1. Install Ant
+	$ sudo apt-get install ant
+2. Install SVN
+	$ sudo apt-get install subversion
+3. Create new folder and download src from scheckstyle SVN
+	$ cd 'new folder'
+	$ svn co https://checkstyle.svn.sourceforge.net/svnroot/checkstyle checkstyle
+4. Open ./checkstyle/trunk/checkstyle/src
+5. Run Meld File --> New --> Directory Comparison and compare  previous (just downloaded) folder with your */src.
+6. Hierarchy of directories must be identical. Then move changes from your directory to checkstyle original directory. Try to change as more less code.
+7. After all changes and saves we must compile the result of our work with ant and create necessary fils and folder. It's necessary for exposuring bugs and errors in your code. You can use following commands:
+	$ ant compile.checkstyle
+	$ ant compile.testinputs
+	$ ant compile.tests
+	$ ant run.checkstyle
+	$ ant enable.todo
+	$ ant checkstyle.checkstyle //Important
+	$ ant checkstyle.sun_checks //too many errors, don't run
+	$ ant checkstyle.style
+	$ ant run.tests 	//Important
+	$ ant build.bindist	//Create jar files
+	$ ant build.srcdist	//Create src
+	$ ant javadoc
+	$ ant xdocs
+	$ ant report.translation
+	$ ant validate.xml	//Unnecessary	
+	$ ant checkstyle.run	//Failed by default
+	$ ant compile.bcel	//Failed by default
+8. Debuging bugs (it will be on command $ ant checkstyle.checkstyl).
+9. Change directory to the home directory of checkstyle (where build.xml is located) and execute 
+	$ svn diff > mychanges.patch
+10. If svn doesn't create patch and gives next exception:
+    	svn: File '*.*' has inconsistent newlines
+	svn: Inconsistent line ending style
+    Open this file with gedit for example, click SaveAs --> Line Ending and choose Unix/Linux. If this doesn't work, try another Line Ending.
+11. Open patch file and check it. The less changes you see the better. Organize the source files to observe it.
+12. Congratulations! You have done the patch!
