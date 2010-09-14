@@ -1,12 +1,12 @@
-<list>1. Change directory to the home directory of checkstyle (where build.xml is located) and execute
-	<code>$ ant build.bindist</code>	//Create jar files
-2. Open internal directory <b>./target/dist/checkstyle-*.*-*/</b>
-3. Find checkstyle-all-*.*-*.jar file and copy it to the  <b>eclipse/plugins/net.sf.eclipsecs.checkstyle_*.*.*.***/</b>
+1. Change directory to the home directory of checkstyle (where build.xml is located) and execute
+	$ ant build.bindist	//Create jar files
+2. Open internal directory ./target/dist/checkstyle-*.*-*/
+3. Find checkstyle-all-*.*-*.jar file and copy it to the eclipse/plugins/net.sf.eclipsecs.checkstyle_*.*.*.***/
 4. Save checkstyle plugin folder for backup.
-5. Replace exist file  <b>checkstyle-all-5.1.java </b> with your new file.
-6. Go to  <b>.Eclipse/plugins/*checkstylefolder*/com/puppycrawl/tools/checkstyle/checks/*need_directory*/ </b> and open:
-	<code>checkstyle-metadata.properties </code>
-	<code>checkstyle-metadata.xml</code>
+5. Replace exist file checkstyle-all-5.1.java with your new file.
+6. Go to.com/puppycrawl/tools/checkstyle/checks/*need_directory* and open:
+	checkstyle-metadata.properties 
+	checkstyle-metadata.xml
 7. Then add your information about written check. 
 8. Restart Eclipse.
-9. Configure CheckStyle in <b>Eclipse.</b></list>
+9. Configure CheckStyle in Eclipse.
