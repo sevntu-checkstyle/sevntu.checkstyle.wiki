@@ -7,7 +7,7 @@
 	$ svn co https://checkstyle.svn.sourceforge.net/svnroot/checkstyle checkstyle
 4. Open ./checkstyle/trunk/checkstyle/src
 5. Run Meld File --> New --> Directory Comparison and compare  previous (just downloaded) folder with your */src.
-6. Hierarchy of directories must be identical. Then move changes from your directory to checkstyle original directory. Try to change as more less code.
+6. Hierarchy of directories must be identical. Then move changes from your directory to checkstyle original directory. Try to change as more less code
 7. After all changes and saves we must compile the result of our work with ant and create necessary fils and folder. It's necessary for exposuring bugs and errors in your code. You can use following commands:
 	$ ant compile.checkstyle
 	$ ant compile.testinputs
