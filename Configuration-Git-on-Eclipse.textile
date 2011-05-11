@@ -14,14 +14,6 @@ sudo update-alternatives --config wish
 and pick /usr/bin/wish8.5 from the list (3)
 
 ===============================================================================
-Repositories:
-
-github: 
-user:sevntu-checkstyle
-project name:sevntu.checkstyle
-password: sevcheck
-
-===============================================================================
 Manual how to install GIT on Eclipse:
 http://www.vogella.de/articles/EGit/article.html 
 
