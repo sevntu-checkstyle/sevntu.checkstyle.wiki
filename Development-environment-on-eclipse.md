@@ -13,7 +13,7 @@ export PATH=$PATH:$M2_HOME/bin`
 6. Install mercurial plugin from update site
 [[http://www.javaforge.com/project/HGE#download]]
 This update site is working only if you are registered and logged in to this site [[http://www.javaforge.com]].
-7. Open Mercurial repositories view. Right click in it and add "hg:http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle". Checkout it.
+7. Open Mercurial repositories view. Right click in it and add "http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle". Checkout it.
 8. Right click on the project and choose "Maven/Enable dependency management"
 9. Open "Preferences/Java/Installed JREs". Edit the used one and add to the default JVM arguments
 `-Dtestinputs.dir=PATH_TO_CHECKSTYLE_PROJECT/src/testinputs/com/puppycrawl/tools/checkstyle -Dtestsrcs.dir=PATH_TO_CHECKSTYLE_PROJECT/src/tests/com/puppycrawl/tools/checkstyle`
