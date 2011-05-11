@@ -1,1 +1,8 @@
 Welcome to the sevntu.checkstyle wiki!
+
+Available pages:
+* [[Configuration Git on Eclipse]]
+* [[Creation patch for checkstyle]]
+* [[How to add written check to Eclipse]]
+* [[Development environment on Eclipse]]
+* [[Development environment on Netbeans]]
