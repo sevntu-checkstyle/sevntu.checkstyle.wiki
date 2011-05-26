@@ -6,3 +6,4 @@ Available pages:
 * [[How to add written check to Eclipse]]
 * [[Development environment on Eclipse]]
 * [[Development environment on Netbeans]]
+* [[Eclipse plugin plgin compilation]]
