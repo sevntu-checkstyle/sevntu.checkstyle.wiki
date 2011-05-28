@@ -8,16 +8,17 @@ sudo apt-get install git-core
 ```
 sudo apt-get install git-gui
 ```
-3. Just another GUI for git management
-``` 
-sudo apt-get install giggle 
-```
-4. If you installed get-gui you may need to fix ugly fonts:
+ If you installed get-gui you may need to fix ugly fonts:
 ```
 sudo aptitude install tk8.5
 sudo update-alternatives --config wish
 ```
 and pick /usr/bin/wish8.5 from the list (3)
+
+3. Just another GUI for git management
+``` 
+sudo apt-get install giggle 
+```
 
 ===============================================================================
 http://www.eclipse.org/egit/download/  - download plugin for Eclipse
