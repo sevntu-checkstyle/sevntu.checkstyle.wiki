@@ -1,17 +1,30 @@
+This manual is create for Ubuntu 10.04
+
+1. Install Git in Ubuntu:
+```
+sudo apt-get install git-core
+```
+2. Install Grafic User Interface (GUI) for git:
+```
+sudo apt-get install git-gui
+```
+3. Just another GUI for git management
+``` 
+sudo apt-get install giggle 
+```
+4. If you installed get-gui you may need to fix ugly fonts:
+```
+sudo aptitude install tk8.5
+sudo update-alternatives --config wish
+```
+and pick /usr/bin/wish8.5 from the list (3)
+
+===============================================================================
 http://www.eclipse.org/egit/download/  - download plugin for Eclipse
 
 http://flavio.castelli.name/howto_use_git_with_svn - how to use
 
-===============================================================================
-installs for Ubuntu:
-sudo apt-get install git-core
-sudo apt-get install git-gui
-sudo apt-get install giggle 
-
-Cool Fonts for Tcl\Tk:
-sudo aptitude install tk8.5
-sudo update-alternatives --config wish
-and pick /usr/bin/wish8.5 from the list (3)
+http://githowto.com/
 
 ===============================================================================
 Manual how to install GIT on Eclipse:
