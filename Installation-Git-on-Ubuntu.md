@@ -8,7 +8,7 @@ sudo apt-get install git-core
 ```
 sudo apt-get install git-gui
 ```
- If you installed get-gui you may need to fix ugly fonts:
+Run GUI by command "git gui", If you do not like ugly font apply following:
 ```
 sudo aptitude install tk8.5
 sudo update-alternatives --config wish
