@@ -1,4 +1,4 @@
-This manual was created for Ubuntu 10.04
+This manual was created for Ubuntu 10.04 before I found http://help.github.com/linux-set-up-git/
 
 1. Install Git in Ubuntu:
 ```
