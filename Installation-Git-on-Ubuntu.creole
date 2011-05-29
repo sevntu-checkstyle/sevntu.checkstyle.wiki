@@ -25,6 +25,8 @@ Resources to read:
 
 http://progit.org/book/
 
+http://progit.org/book/ru/
+
 http://githowto.com/
 
 http://flavio.castelli.name/howto_use_git_with_svn
