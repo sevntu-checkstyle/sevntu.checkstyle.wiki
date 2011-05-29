@@ -21,15 +21,15 @@ sudo apt-get install giggle
 ```
 
 ===============================================================================
-http://www.eclipse.org/egit/download/  - download plugin for Eclipse
-
-http://flavio.castelli.name/howto_use_git_with_svn - how to use
-
+Resources to read:
+http://progit.org/book/
 http://githowto.com/
 
+http://flavio.castelli.name/howto_use_git_with_svn - how to use
 ===============================================================================
 Manual how to install GIT on Eclipse:
 http://www.vogella.de/articles/EGit/article.html 
+http://www.eclipse.org/egit/download/  - download plugin for Eclipse
 
 ===============================================================================
 Local GitHub Config:
