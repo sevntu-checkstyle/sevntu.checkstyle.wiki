@@ -22,6 +22,7 @@ sudo apt-get install giggle
 
 ===============================================================================
 Resources to read:
+
 http://progit.org/book/
 
 http://githowto.com/
