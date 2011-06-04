@@ -5,8 +5,9 @@ cvs -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs logi
 cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_3_0 .
 ```
 2. Build eclipse-cs-parent. 
-Comment following line in file net.sf.eclipsecs.parent/pom.xml
+Comment following lines in file net.sf.eclipsecs.parent/pom.xml
 ```
+<module>../net.sf.eclipsecs.doc</module> 
 <module>../net.sf.eclipsecs-updatesite</module> 
 ```
 compile eclipsecs
