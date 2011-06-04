@@ -2,7 +2,7 @@
 1. Checkout eclipse-cs sources (https://sourceforge.net/projects/eclipse-cs/develop).
 ```
 cvs -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs login 
-cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co .
+cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_3_0 .
 ```
 2. Build eclipse-cs-parent. It may be fail at compilation. Remove from aggregate pom.xml unbuildable projects.
 3. Checkout checkstyle sources.
