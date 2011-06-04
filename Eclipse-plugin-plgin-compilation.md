@@ -20,4 +20,10 @@ mvn install
 cd ../net.sf.eclipsecs.ui
 mvn install
 ```
+3. Comment out all modules in file and install net.sf.eclipsecs.parent
+```
+cd ../net.sf.eclipsecs.parent
+Comment out all modules in pom.xml
+mvn install
+```
 5. That is all - now you are able to build Sevntu plugin for Eclipse checkstyle plugin
