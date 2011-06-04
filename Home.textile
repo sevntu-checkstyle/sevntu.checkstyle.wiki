@@ -1,7 +1,7 @@
 Welcome to the sevntu.checkstyle wiki!
 
 Available pages:
-* [[Installation Git and Maven3 on Ubuntu]]
+* [[Prepare Development Environment in Ubuntu 10.04]]
 * [[Creation patch for checkstyle]]
 * [[How to add written check to Eclipse]]
 * [[Development environment on Eclipse]]
