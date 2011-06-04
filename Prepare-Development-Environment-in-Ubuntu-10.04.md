@@ -38,6 +38,13 @@ export PATH=$M2:$PATH
 ```
 
 ===============================================================================
+Install CVS
+```
+sudo apt-get install cvs
+```
+
+
+
 ### Resources to read
 
 http://progit.org/book/
