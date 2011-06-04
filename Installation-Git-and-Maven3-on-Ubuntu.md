@@ -38,7 +38,7 @@ export PATH=$M2:$PATH
 ```
 
 ===============================================================================
-Resources to read:
+### Resources to read
 
 http://progit.org/book/
 
