@@ -24,14 +24,19 @@ sudo apt-get install giggle
 
 
 ### Install Maven3
-1 Download binaries http://maven.apache.org/download.html
+
+1. Download binaries http://maven.apache.org/download.html
+
 2. Unpack them and copy to /usr/shared/maven3
+
 3. add to ~/.bashrc
+
 ```
 export M2_HOME=/usr/share/maven3
 export M2=$M2_HOME/bin
 export PATH=$M2:$PATH
 ```
+
 ===============================================================================
 Resources to read:
 
