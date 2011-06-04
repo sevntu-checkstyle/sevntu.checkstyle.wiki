@@ -4,7 +4,16 @@
 cvs -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs login 
 cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_3_0 .
 ```
-2. Build eclipse-cs-parent. 
+2. Build 
+```
+cd net.sf.eclipsecs.checkstyle
+mvn install
+cd ../net.sf.eclipsecs.core
+mvn install
+cd ../net.sf.eclipsecs.ui
+mvn install
+```
+eclipse-cs-parent. 
 Comment following lines in file net.sf.eclipsecs.parent/pom.xml
 ```
 <module>../net.sf.eclipsecs.doc</module> 
