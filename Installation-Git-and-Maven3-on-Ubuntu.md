@@ -20,8 +20,11 @@ and pick /usr/bin/wish8.5 from the list (3)
 sudo apt-get install giggle 
 ```
 
-Install Maven3
-1. Download binaries http://maven.apache.org/download.html
+----
+
+
+### Install Maven3
+1 Download binaries http://maven.apache.org/download.html
 2. Unpack them and copy to /usr/shared/maven3
 3. add to ~/.bashrc
 ```
