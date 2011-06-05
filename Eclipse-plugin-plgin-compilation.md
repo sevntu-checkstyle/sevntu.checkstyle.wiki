@@ -40,7 +40,7 @@ mvn install
 ```
 5. That is all - now you are able to build Sevntu plugin for Eclipse checkstyle plugin
 Open in Eclipse workspace following projects for convenient work
-checkstyle
-checkstyle.ext
-sevntu-checks
-sevntu-checks-tests
+* checkstyle
+* checkstyle.ext
+* sevntu-checks
+* sevntu-checks-tests
