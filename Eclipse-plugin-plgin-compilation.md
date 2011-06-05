@@ -6,6 +6,11 @@ cd checkstyle
 mvn install
 mvn jar:test-jar install
 ```
+generate Eclipse project file ".project" for checkstyle:
+```
+mvn eclipse:eclipse
+```
+
 1. Checkout eclipse-cs sources (https://sourceforge.net/projects/eclipse-cs/develop).
 ```
 cvs -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs login 
