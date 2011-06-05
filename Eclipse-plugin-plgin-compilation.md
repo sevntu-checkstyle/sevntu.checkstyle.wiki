@@ -31,4 +31,16 @@ cd ../net.sf.eclipsecs.parent
 Comment out all modules in pom.xml
 mvn install
 ```
+4. Compile SevNTU sources:
+```
+cd checks-for-upstream
+mvn install
+cd ../eclipse-plugin-plugin
+mvn install
+```
 5. That is all - now you are able to build Sevntu plugin for Eclipse checkstyle plugin
+Open in Eclipse workspace following projects for convenient work
+checkstyle
+checkstyle.ext
+sevntu-checks
+sevntu-checks-tests
