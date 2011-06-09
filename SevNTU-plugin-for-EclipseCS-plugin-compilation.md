@@ -39,7 +39,7 @@ cd ../eclipse-plugin-plugin
 mvn install
 ```
 5. That is all - now you are able to build Sevntu plugin for Eclipse checkstyle plugin
-Open in Eclipse workspace following projects for convenient work
+Import "as Maven projects" in Eclipse workspace following projects for convenient work
 ```
 checkstyle
 checkstyle-sevntu
