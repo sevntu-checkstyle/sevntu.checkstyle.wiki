@@ -42,7 +42,6 @@ mvn install
 Open in Eclipse workspace following projects for convenient work
 ```
 checkstyle
-checkstyle.ext
-sevntu-checks
-sevntu-checks-tests
+checkstyle-sevntu
+eclipsecs-sevntu-plugin
 ```
