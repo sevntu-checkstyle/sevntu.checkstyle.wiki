@@ -1,4 +1,4 @@
-1. Install maven3
+1. [[Prepare Development Environment in Ubuntu 10.04]]
 2. Checkout checkstyle sources and build them.
 ```
 hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
