@@ -48,6 +48,7 @@ eclipsecs-sevntu-plugin
 8. Do changes and ...
 
 9. Run Tests
+
 Open "Preferences/Java/Installed JREs". Edit the used one and add to the default JVM arguments
 ```
 -Dtestinputs.dir=<PATH_TO_CHECKSTYLE_PROJECT>/src/testinputs/com/puppycrawl/tools/checkstyle 
@@ -55,6 +56,10 @@ Open "Preferences/Java/Installed JREs". Edit the used one and add to the default
 ```
 Alternatively right click on the checkstyle project, choose "Run as/Run configurations". Double-click on the Junit to create new run configuration. In tab "test" choose Junit4 runner. In tab "Arguments" add to the VM arguments.
 
-10. To create Plugin jar select project "eclipsecs-sevntu-plugin", in context menu "Export -> Plug-in Deployment/Deployable plug-ins and fragments". Press "Next" . Provide Destination Directory. Press "Finish".
+10. To create Plugin jar
 
-11. Result jar - com.github.sevntu.checks_1.0.0.jar. Should be copied to <ECLISE_FOLDER>/pligins. Launch Eclipse. Select menu - Window - Preferences -> Checkstyle. Select Configuration and press "Configure". In list of groups will be "SevNTU checks". Enjoy. 
+Select project "eclipsecs-sevntu-plugin", in context menu "Export -> Plug-in Deployment/Deployable plug-ins and fragments". Press "Next" . Provide Destination Directory. Press "Finish".
+
+11. Add plugin to eclipse
+
+Result jar - com.github.sevntu.checks_1.0.0.jar. Should be copied to <ECLISE_FOLDER>/pligins. Launch Eclipse. Select menu - Window - Preferences -> Checkstyle. Select Configuration and press "Configure". In list of groups will be "SevNTU checks". Enjoy. 
