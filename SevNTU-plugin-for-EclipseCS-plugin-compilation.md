@@ -45,3 +45,6 @@ checkstyle
 checkstyle-sevntu
 eclipsecs-sevntu-plugin
 ```
+6. To create Plugin jar select project "eclipsecs-sevntu-plugin", in context menu "Export -> Plug-in Deployment/Deployable plug-ins and fragments". Press "Next" . Provide Destination Directory. Press "Finish".
+
+7. Result jar - com.github.sevntu.checks_1.0.0.jar. Should be copied to <ECLISE_FOLDER>/pligins. Launch Eclipse. Select menu - Window - Preferences -> Checkstyle. Select Configuration and press "Configure". In list of groups will be "SevNTU checks". Enjoy. 
