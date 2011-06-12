@@ -1,4 +1,3 @@
-
 ### Install GIT
 
 1. Install Git in Ubuntu: http://help.github.com/linux-set-up-git/
@@ -39,7 +38,11 @@ sudo apt-get install cvs
 ### Install Mercurial. 
 If you are using ubuntu 10.04, you need a new version from ppa:
 [[https://launchpad.net/~mercurial-ppa/+archive/releases]]
-
+```
+sudo add-apt-repository  ppa:mercurial-ppa/releases
+sudo apt-get update
+sudo apt-get install mercurial
+```
 ### Download Eclipse.
 1. Unpack Eclipse and launch
 5. Install maven plugin from update site
