@@ -3,5 +3,4 @@ Welcome to the sevntu.checkstyle wiki!
 Available pages:
 * [[Prepare Development Environment in Ubuntu 10.04]]
 * [[Creation patch for checkstyle]]
-* [[Development environment on Eclipse]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
