@@ -44,9 +44,4 @@ sudo apt-get update
 sudo apt-get install mercurial
 ```
 ### Download Eclipse.
-1. Unpack Eclipse and launch
-5. Install maven plugin from update site
-[[http://m2eclipse.sonatype.org/sites/m2e]]
-6. Install mercurial plugin from update site
-[[http://www.javaforge.com/project/HGE#download]]
-This update site is working only if you are registered and logged in to this site [[http://www.javaforge.com]].
+[[Development environment on Eclipse]]
