@@ -4,3 +4,4 @@ Available pages:
 * [[Prepare Development Environment in Ubuntu 10.04]]
 * [[Creation patch for checkstyle]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
+* [[Release plugin to update site]]
