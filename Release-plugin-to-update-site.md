@@ -34,7 +34,7 @@ eclipsecs-sevntu-plugin-site
 
 5. eclipsecs-sevntu-plugin: update version in plugin.xml, tab "Overview".
 
-6. eclipsecs-sevntu-plugin-feature: remove old plugin version on tab "Plugins" and add new version.
+6. eclipsecs-sevntu-plugin-feature: Tab "Overview" update version. Remove old plugin version on tab "Plugins" and add new version.
 7. eclipsecs-sevntu-plugin-site: Open site.xml, tab "Site Map" press "Add feature" select new version, press "Build" for new feature version.
 
 8. Verify that new version appear in folders "features" and "plugins"
