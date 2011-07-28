@@ -3,7 +3,11 @@ Assuming that mercurial is already installed.
 ```
 $hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
 ```
-2. Add your check. After that your local repository will look like this:
+2. Add your check. Check, that all is normal:
+```
+...checstyle$mvn clean package 
+```
+Should give no warnings. Your local repository will look like this:
 ```
 ...checkstyle$ hg st
 M src/checkstyle/com/puppycrawl/tools/checkstyle/checks/coding/messages.properties
