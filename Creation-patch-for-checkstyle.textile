@@ -1,2 +1,44 @@
-1. Assuming that git, mercurial are already installed.
-2... TODO
+Assuming that mercurial is already installed.
+1. Clone upstream
+```
+$hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
+```
+2. Add your check. After that your local repository will look like this:
+```
+...checkstyle$ hg st
+M src/checkstyle/com/puppycrawl/tools/checkstyle/checks/coding/messages.properties
+? src/checkstyle/com/puppycrawl/tools/checkstyle/checks/coding/MethodLimitCheck.java
+? src/testinputs/com/puppycrawl/tools/checkstyle/coding/InputMethodLimitCheck.java
+? src/tests/com/puppycrawl/tools/checkstyle/checks/coding/MethodLimitCheckTest.java
+```
+
+3. Add your newly created files to commit
+```
+...checkstyle$ hg add
+adding src/checkstyle/com/puppycrawl/tools/checkstyle/checks/coding/MethodLimitCheck.java
+adding src/testinputs/com/puppycrawl/tools/checkstyle/coding/InputMethodLimitCheck.java
+adding src/tests/com/puppycrawl/tools/checkstyle/checks/coding/MethodLimitCheckTest.java
+```
+4. Commit changes to your local mercurial repo
+4.1. Make sure that your name is specified in the mercurial prefrences:
+```
+$ cat  ~/.hgrc
+[ui]
+username = John Smith <jsmith@example.com>
+```
+4.2. Perform the commit:
+```
+...checkstyle$ hg commit -m"MethodLimitCheck was introduced"
+```
+5. Prepare patch:\
+```
+...checkstyle$ hg export tip > ~/MethodLimitCheck.patch
+```
+6. Check that all is normal:
+```
+$cd ..
+$hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle checkstyle.check
+$hg import ~/MethodLimitCheck.patch
+```
+Now you check should be in this (checkstyle.check) your local repo.
+7. Send the MethodLimitCheck.patch to Ccheckstyle upstream. 
