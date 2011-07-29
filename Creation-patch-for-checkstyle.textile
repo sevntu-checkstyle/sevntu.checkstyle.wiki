@@ -3,7 +3,7 @@ Assuming that mercurial is already installed.
 ```
 $hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
 ```
-2. Add your check. Check, that all is normal:
+2. Add your check to this recently cloned mercurial repo. Check, that all is normal:
 ```
 ...checstyle$mvn clean package 
 ```
