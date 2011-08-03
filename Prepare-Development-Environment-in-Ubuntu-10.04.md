@@ -10,11 +10,6 @@ sudo update-alternatives --config wish
 ```
 and pick /usr/bin/wish8.5 from the list (3)
 
-### Install Maven2
-```
-sudo apt-get install maven
-```
-
 ### Install Maven3
 
 1. Download binaries http://maven.apache.org/download.html
