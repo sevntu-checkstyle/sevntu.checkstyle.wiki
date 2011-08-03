@@ -33,9 +33,9 @@ mvn install
 ```
 6. Compile SevNTU sources:
 ```
-cd checks-for-upstream
+cd checkstyle-sevntu
 mvn install
-cd ../eclipse-plugin-plugin
+cd ../eclipsecs-sevntu-plugin
 mvn install
 ```
 7. That is all - now you are able to build Sevntu plugin for Eclipse checkstyle plugin
