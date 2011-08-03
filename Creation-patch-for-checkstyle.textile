@@ -5,7 +5,7 @@ $hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
 ```
 2. Add your check to this recently cloned mercurial repo. Check, that all is normal:
 ```
-...checstyle$mvn clean package 
+...checstyle$mvn clean verify 
 ```
 Should give no warnings. Your local repository will look like this:
 ```
