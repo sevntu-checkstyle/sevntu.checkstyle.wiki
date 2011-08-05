@@ -45,4 +45,8 @@ $hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
 $hg import ~/MethodLimitCheck.patch
 ```
 Now you check should be in this (checkstyle.check) your local repo.
-7. Send the MethodLimitCheck.patch to Ccheckstyle upstream. 
+7. To prepare checkstyle-XXX-all.jar to test from console, run:
+```
+$mvn -Pdistro package
+```
+8. Send the MethodLimitCheck.patch to Ccheckstyle upstream. 
