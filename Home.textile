@@ -5,3 +5,4 @@ Available pages:
 * [[Creation patch for checkstyle]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
 * [[Release plugin to update site]]
+* [[Articles about Git Hub usage]] (in Russian)
