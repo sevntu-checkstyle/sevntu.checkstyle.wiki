@@ -1,3 +1,5 @@
+Author is Ruslan Dyachenko.
+
 After finishing work under your new check you need format your code with Checkstyle format to avoid error messages while building Checkstyle project with your check.
 
 **STEPS:**
