@@ -7,3 +7,4 @@ Available pages:
 * [[Release plugin to update site]]
 * [[Articles about Git Hub usage]] (in Russian)
 * [[General workflow for developing code to be merged with pull-request|https://github.com/diaspora/diaspora/wiki/Git-Workflow]]
+* [[Fork and Pull Request workflow]]
