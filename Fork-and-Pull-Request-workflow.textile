@@ -1,81 +1,55 @@
 Author is Ruslan Dyachenko.
 
-After finishing work under your new check you need format your code with Checkstyle format to avoid error messages while building Checkstyle project with your check.
+                                                                     
+                                                                     
+                                                                     
+                                             
+1. "Fork a repo":http://help.github.com/fork-a-repo/ **sevntu-checkstyle/sevntu.checkstyle**.
 
-**STEPS:**
-
-0. Download Checkstyle Project:
+2. Clone the **sevntu.checkstyle** project to your local machine (**username** - your Github user account name.):
 ```
-$hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
+$ git clone git@github.com:username/sevntu.checkstyle.git
 ```
-1. Use "this formatter":https://github.com/rusya7/sevntu.checkstyle/blob/gh-pages/wiki-pages-content/Checkstyle-Formatter.xml which is approximate to origin Checkstyle format. Run Eclipse: **Windows -- Preferences -- Java -- Code Style -- Formatter** and import it. Apply formatter on your code.
+3. Configure remotes:
+```
+$ cd sevntu.checkstyle
+$ git remote add upstream git://github.com/sevntu-checkstyle/sevntu.checkstyle.git
+```
+4. Create a branch for new issue:
+```
+$ git checkout -b new-issue
+```
+5. Develop on **new-issue** branch, but **Do not merge the upstream master with your development branch!!**
 
-2. As provided formatter isn't cover all Checkstyle requirements, this step represents the coverage of remaining cases.
+6. Commit changes to **new-issue** branch:
+```
+$ git add .
+$ git commit -m "commit message"
+```
+7. Fetch upstream:
+```
+$ git fetch upstream
+```
+8. Update local master:
+```
+$ git checkout master
+$ git pull upstream master
+```
+9. Repeat steps 5-8 till dev is complete.
 
-2.1. **Right click** on project where you have written your check -- **Preferences -- Checkstyle -- 'Local Check Configurations' tab -- New**.
+10. Rebase **new-issue** branch on top of the upstream master:
+```
+$ git checkout new-issue
+$ git rebase master
+```
+11. In the process of the **rebase**, it may discover conflicts. In that case it will stop and allow you to fix the conflicts. After fixing conflicts, use **git add .** to update the index with those contents, and then just run:
+```
+$ git rebase --continue
+```
+12. Push branch to GitHub:
+```
+$ git push origin new-issue
+```
+13. Send a "Pull Request":http://help.github.com/send-pull-requests/.
 
-2.2. In opened dialog choose Type - **External Configuration File**. Write a Name of a new configuration. Browse Location: go to the Checkstyle project folder and choose **checkstyle_checks.xml** file. Press **Additional properties...** button:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-1.png!
- 
-2.3. Press **Find unresolved properties** button:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-2.png!
-
-2.4. In opened dialog press **Yes**:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-3.png!
-
-2.5. Now you need to add values for properties.
-
-* **checkstyle.header.file** property:
-Press **Edit...**. In **Value** text field paste a path to **java.header** file which is in Checkstyle project folder:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-4.png!
-
-* **checkstyle.importcontrol.file** property:
-Press **Edit...**. In **Value** text field paste a path to **import-control.xml** file which is in Checkstyle project folder:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-5.png!
-
-* **checkstyle.suppressions.file** property:
-Press **Edit...**. In **Value** text field paste a path to **suppressions.xml** file which is in Checkstyle project folder:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-6.png!
-
-* **translation.severity** property:
-Press **Edit...**. In **Value** text field write **ignore**:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-7.png!
-
-2.6. Press **Ok** and return to the Checkstyle preference page. Choose **Main** tab, from combo list choose your new configuration. Press **Ok**:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-8.png!
-
-2.7. **Right click** on your project -- **Checkstyle -- Activate Checkstyle**. Fix all checkstyle warnings.
-
-* **checkstyle.header.file** property:
-Press **Edit...**. In **Value** text field paste a path to **java.header** file which is in Checkstyle project folder:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-4.png!
-
-* **checkstyle.importcontrol.file** property:
-Press **Edit...**. In **Value** text field paste a path to **import-control.xml** file which is in Checkstyle project folder:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-5.png!
-
-* **checkstyle.suppressions.file** property:
-Press **Edit...**. In **Value** text field paste a path to **suppressions.xml** file which is in Checkstyle project folder:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-6.png!
-
-* **translation.severity** property:
-Press **Edit...**. In **Value** text field write **ignore**:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-7.png!
-
-2.6. Press **Ok** and return to the Checkstyle preference page. Choose **Main** tab, from combo list choose your new configuration. Press **Ok**:
-
-!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-8.png!
-
-2.7. **Right click** on your project -- **Checkstyle -- Activate Checkstyle**. Fix all checkstyle warnings.
+More detailed information you can find on "Git-Workflow":https://github.com/diaspora/diaspora/wiki/Git-Workflow, "Git-rebase (Manual Page)":http://kernel.org/pub/software/scm/git/docs/git-rebase.html and "Rebasing":http://book.git-scm.com/4_rebasing.html.
