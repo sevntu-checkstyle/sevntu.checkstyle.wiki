@@ -1,0 +1,53 @@
+After finishing work under your new check you need format your code with Checkstyle format to avoid error messages while building Checkstyle project with your check.
+
+**STEPS:**
+
+0. Download Checkstyle Project:
+```
+$hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
+```
+1. Use "this formatter":https://github.com/rusya7/sevntu.checkstyle/blob/gh-pages/wiki-pages-content/Checkstyle-Formatter.xml which is approximate to origin Checkstyle format. Run Eclipse: **Windows -- Preferences -- Java -- Code Style -- Formatter** and import it. Apply formatter on your code.
+
+2. As provided formatter isn't cover all Checkstyle requirements, this step represents the coverage of remaining cases.
+
+2.1. **Right click** on project where you have written your check -- **Preferences -- Checkstyle -- 'Local Check Configurations' tab -- New**.
+
+2.2. In opened dialog choose Type - **External Configuration File**. Write a Name of a new configuration. Browse Location: go to the Checkstyle project folder and choose **checkstyle_checks.xml** file. Press **Additional properties...** button:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-1.png!
+ 
+2.3. Press **Find unresolved properties** button:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-2.png!
+
+2.4. In opened dialog press **Yes**:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-3.png!
+
+2.5. Now you need to add values for properties.
+
+* **checkstyle.header.file** property:
+Press **Edit...**. In **Value** text field paste a path to **java.header** file which is in Checkstyle project folder:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-4.png!
+
+* **checkstyle.importcontrol.file** property:
+Press **Edit...**. In **Value** text field paste a path to **import-control.xml** file which is in Checkstyle project folder:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-5.png!
+
+* **checkstyle.suppressions.file** property:
+Press **Edit...**. In **Value** text field paste a path to **suppressions.xml** file which is in Checkstyle project folder:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-6.png!
+
+* **translation.severity** property:
+Press **Edit...**. In **Value** text field write **ignore**:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-7.png!
+
+2.6. Press **Ok** and return to the Checkstyle preference page. Choose **Main** tab, from combo list choose your new configuration. Press **Ok**:
+
+!https://github.com/rusya7/sevntu.checkstyle/raw/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-8.png!
+
+2.7. **Right click** on your project -- **Checkstyle -- Activate Checkstyle**. Fix all checkstyle warnings.
