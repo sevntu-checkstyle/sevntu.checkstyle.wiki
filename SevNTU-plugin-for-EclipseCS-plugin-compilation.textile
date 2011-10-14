@@ -14,7 +14,7 @@ mvn eclipse:eclipse
 3. Checkout eclipse-cs sources (https://sourceforge.net/projects/eclipse-cs/develop).
 ```
 cvs -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs login 
-cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_3_0 .
+cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_4_1 .
 ```
 4. Build 
 ```
@@ -62,4 +62,4 @@ Select project "eclipsecs-sevntu-plugin", in context menu "Export -> Plug-in Dep
 
 11. Add plugin to eclipse
 
-Result jar - com.github.sevntu.checks_1.0.0.jar. Should be copied to <ECLISE_FOLDER>/pligins. Launch Eclipse. Select menu - Window - Preferences -> Checkstyle. Select Configuration and press "Configure". In list of groups will be "SevNTU checks". Enjoy. 
+Result jar - com.github.sevntu.checks_1.0.X.jar. Should be copied to <ECLISE_FOLDER>/pligins. Launch Eclipse. Select menu - Window - Preferences -> Checkstyle. Select Configuration and press "Configure". In list of groups will be "SevNTU checks". Enjoy. 
