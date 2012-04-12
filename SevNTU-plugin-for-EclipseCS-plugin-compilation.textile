@@ -12,9 +12,8 @@ mvn eclipse:eclipse
 ```
 
 3. Checkout eclipse-cs sources (https://sourceforge.net/projects/eclipse-cs/develop).
-```
-cvs -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs login 
-cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_4_1 .
+``` 
+cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_5_0 .
 ```
 4. Build 
 ```
