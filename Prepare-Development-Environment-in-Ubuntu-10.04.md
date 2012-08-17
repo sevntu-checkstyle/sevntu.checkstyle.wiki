@@ -42,3 +42,5 @@ sudo apt-get install mercurial
 1. Unpack Eclipse and launch
 2. Install maven plugin from update site http://m2eclipse.sonatype.org/sites/m2e
 3. Install mercurial plugin from update site http://www.javaforge.com/project/HGE#download This update site is working only if you are registered and logged in to this site http://www.javaforge.com.
+4. Install eclipse-cs plugin from http://eclipse-cs.sourceforge.net/downloads.html it is necessary for our plugin compilation.
+
