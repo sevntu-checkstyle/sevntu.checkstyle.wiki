@@ -3,10 +3,13 @@ Welcome to the sevntu.checkstyle wiki!
 Available pages:
 * [[Prepare Development Environment in Ubuntu 10.04]]
 * [[Before Development]]
+* [[Fork and Pull Request workflow]]
+* [[Format code with Checkstyle format]]
 * [[Creation patch for checkstyle]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
 * [[Release plugin to update site]]
+
+***
+
 * [[Articles about Git Hub usage]] (in Russian)
 * [[General workflow for developing code to be merged with pull-request|https://github.com/diaspora/diaspora/wiki/Git-Workflow]]
-* [[Fork and Pull Request workflow]]
-* [[Format code with Checkstyle format]]
