@@ -1,0 +1,52 @@
+### Install GIT
+
+1. Install Git in Ubuntu: http://help.github.com/linux-set-up-git/
+
+2. Change fonts in GUI
+Run GUI by command "git gui", If you do not like ugly font apply following:
+```
+sudo aptitude install tk8.5
+sudo update-alternatives --config wish
+```
+and pick /usr/bin/wish8.5 from the list (3)
+
+### Install Java Sun/Oracle
+1 Follow instructions from, chapter "Usage": https://github.com/flexiondotorg/oab-java6
+after Update repository
+```
+sudo apt-get update
+```
+2 Install Sun Java6 JDK from Synaptic Package Manager. 
+```
+sudo apt-get install sun-java6-jdk sun-java6-source sun-java6-plugin
+```
+3 Add to ~/.profile (execute the same, to define these variables in terminal)
+```
+export JAVA_HOME=/usr/lib/jvm/java-6-sun
+export PATH=$PATH:$JAVA_HOME
+```
+make sure that ```ls -la /etc/alternatives/java``` point to your JDK.
+
+### Install Maven3. 
+It will be necessary for compilation
+
+1. Install
+```
+sudo apt-get install maven
+```
+
+2. add to ~/.bashrc
+```
+export PATH=/usr/share/maven/bin:$PATH
+```
+
+### Install Mercurial. 
+It will be necessary for downloading main Checkstyle project.
+```
+sudo apt-get install mercurial
+```
+
+### Download Eclipse EE.
+1. Unpack Eclipse and launch
+2. Install eclipse-cs plugin from http://eclipse-cs.sourceforge.net/downloads.html it is necessary for our plugin compilation.
+
