@@ -11,12 +11,7 @@ sudo update-alternatives --config wish
 and pick /usr/bin/wish8.5 from the list (3)
 
 ### Install Java Sun/Oracle
-1 Follow instructions from, chapter "Usage": https://github.com/flexiondotorg/oab-java6
-after Update repository
-```
-sudo apt-get update
-```
-2 Install Sun Java6 JDK from Synaptic Package Manager. 
+1 Install Sun Java6 JDK from Synaptic Package Manager. 
 ```
 sudo apt-get install sun-java6-jdk sun-java6-source sun-java6-plugin
 ```
