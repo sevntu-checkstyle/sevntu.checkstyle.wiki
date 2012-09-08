@@ -8,7 +8,7 @@ Run GUI by command "git gui", If you do not like ugly font apply following
 sudo aptitude install tk8.5
 sudo update-alternatives --config wish
 ```
-and pick /usr/bin/wish8.5 from the list (3)
+and pick /usr/bin/wish8.5
 
 ### Install Java Sun/Oracle
 1 Follow instructions from, chapter "Usage": https://github.com/flexiondotorg/oab-java6
