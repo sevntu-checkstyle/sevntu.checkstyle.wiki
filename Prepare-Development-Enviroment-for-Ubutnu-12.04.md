@@ -2,8 +2,8 @@
 
 1. Install Git in Ubuntu: http://help.github.com/linux-set-up-git/
 
-2. Change fonts in GUI
-Run GUI by command "git gui", If you do not like ugly font apply following:
+2. Change fonts in GUI:
+Run GUI by command "git gui", If you do not like ugly font apply following
 ```
 sudo aptitude install tk8.5
 sudo update-alternatives --config wish
