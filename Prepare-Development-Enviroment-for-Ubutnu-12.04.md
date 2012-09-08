@@ -35,7 +35,7 @@ It will be necessary for compilation
 sudo apt-get install maven
 ```
 
-2. add to ~/.bashrc
+2. add to ~/.profile
 ```
 export PATH=/usr/share/maven/bin:$PATH
 ```
