@@ -52,8 +52,9 @@ $ git rebase master
 $ git rebase --continue
 ```
 13. Push branch to GitHub (with all your final changes and actual code of sevntu.checkstyle):
+We forcing changes to your issue branch(our sand box) is not common branch, and rebasing means recreation of commits so no way to push without force. NEVER force to common branch.
 ```
-$ git push origin my-new-check
+$ git push origin my-new-check --force
 ```
 14. Send a "Pull Request":http://help.github.com/send-pull-requests/.
 
