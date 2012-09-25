@@ -1,3 +1,6 @@
+the most recent info from Checkstyle project - http://checkstyle.sourceforge.net/contributing.html
+
+
 Assuming that mercurial is already installed.
 1. Clone upstream
 ```
