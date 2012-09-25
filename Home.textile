@@ -6,7 +6,7 @@ Available pages:
 * [[Development workflow with Git: Fork, Branching, Commits, and Pull Request]]
 * [[Format code with Checkstyle format]]
 * [[Creation patch for checkstyle]]
-* [[SevNTU plugin for EclipseCS plugin compilation]]
+* [[Test build creation]]
 * [[Release plugin to update site]]
 
 ***
