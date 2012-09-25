@@ -1,3 +1,5 @@
+OUTDATED!!!
+
 1. [[Prepare Development Environment in Ubuntu 10.04]]
 2. Checkout checkstyle sources and build them.
 ```
