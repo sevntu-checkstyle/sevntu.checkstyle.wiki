@@ -41,7 +41,7 @@ export PATH=/usr/share/maven/bin:$PATH
 ```
 
 ### Install Mercurial. 
-It will be necessary for downloading main Checkstyle project.
+It will be necessary for downloading main [Checkstyle](http://checkstyle.sourceforge.net/contributing.html) project and preparing patch.
 ```
 sudo apt-get install mercurial
 ```
