@@ -15,13 +15,13 @@ $ git clone git@github.com/username/sevntu.checkstyle.git
 $ cd sevntu.checkstyle
 $ git remote add upstream git://github.com/sevntu-checkstyle/sevntu.checkstyle.git
 ```
-4. Create a branch for new issue:
+4. Create a branch for new check:
 ```
-$ git checkout -b new-issue
+$ git checkout -b my-new-check
 ```
-5. Develop on **new-issue** branch, but **Do not merge the upstream master with your development branch!!**
+5. Develop on **my-new-check** branch only, but **Do not merge the upstream master with your development branch!!**
 
-6. Commit changes to **new-issue** branch:
+6. Commit changes to **my-new-check** branch:
 ```
 $ git add .
 $ git commit -m "commit message"
@@ -37,9 +37,9 @@ $ git pull upstream master
 ```
 9. Repeat steps 5-8 till dev is complete.
 
-10. Rebase **new-issue** branch on top of the upstream master:
+10. Rebase **my-new-check** branch on top of the upstream master:
 ```
-$ git checkout new-issue
+$ git checkout my-new-check
 $ git rebase master
 ```
 11. In the process of the **rebase**, it may discover conflicts. In that case it will stop and allow you to fix the conflicts. After fixing conflicts, use **git add .** to update the index with those contents, and then just run:
@@ -48,7 +48,7 @@ $ git rebase --continue
 ```
 12. Push branch to GitHub:
 ```
-$ git push origin new-issue
+$ git push origin my-new-check
 ```
 13. Send a "Pull Request":http://help.github.com/send-pull-requests/.
 
