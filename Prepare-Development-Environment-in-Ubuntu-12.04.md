@@ -48,5 +48,5 @@ sudo apt-get install mercurial
 
 ### Download Eclipse EE.
 1. Unpack Eclipse and launch
-2. Install eclipse-cs plugin from http://eclipse-cs.sourceforge.net/downloads.html it is necessary for our plugin compilation.
+2. Install eclipse-cs plugin from http://eclipse-cs.sourceforge.net/downloads.html it is necessary for our plugin compilation, this will help you testing, ... .
 
