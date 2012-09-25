@@ -1,4 +1,4 @@
-the most recent info from Checkstyle project - http://checkstyle.sourceforge.net/contributing.html
+the most recent info from Checkstyle project, "contributing page":http://checkstyle.sourceforge.net/contributing.html.
 
 
 Assuming that mercurial is already installed.
