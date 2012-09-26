@@ -8,7 +8,7 @@ After finishing work under your new check you need format your code with Checkst
 ```
 $hg clone http://checkstyle.hg.sourceforge.net:8000/hgroot/checkstyle/checkstyle
 ```
-1. Use "this formatter":https://github.com/rusya7/sevntu.checkstyle/blob/gh-pages/wiki-pages-content/Checkstyle-Formatter.xml which is approximate to origin Checkstyle format. Run Eclipse: **Windows -- Preferences -- Java -- Code Style -- Formatter** and import it. Apply formatter on your code.
+1. Use "this formatter":https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/sevntu-checks/CheckstyleFormatterForEclipse.xml which is approximate to origin Checkstyle format. Run Eclipse: **Windows -- Preferences -- Java -- Code Style -- Formatter** and import it. Apply formatter on your code.
 
 2. As provided formatter isn't cover all Checkstyle requirements, this step represents the coverage of remaining cases.
 
