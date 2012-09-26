@@ -4,7 +4,7 @@ Available pages:
 * [[Prepare Development Environment in Ubuntu 12.04]]
 * [[Before Development]]
 * [[Development workflow with Git: Fork, Branching, Commits, and Pull Request]]
-* [[Format code with Checkstyle format]]
+* [[Java code Formater and Checkstyle configuration for development]]
 * [[Test build creation]]
 * [[Creation patch for checkstyle]]
 * [[Release plugin to update site]]
