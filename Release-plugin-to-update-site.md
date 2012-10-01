@@ -1,3 +1,5 @@
+OUTDATED !!! now done automatically
+
 source of wisdom http://wiki.eclipse.org/FAQ_How_do_I_create_an_update_site_%28site.xml%29%3F
 
 1. Clone or get all latest changes from remote repository of Plugin
