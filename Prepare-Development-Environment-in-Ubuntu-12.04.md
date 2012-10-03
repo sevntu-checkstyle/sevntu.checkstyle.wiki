@@ -25,7 +25,7 @@ sudo apt-get install sun-java6-jdk sun-java6-source sun-java6-plugin
 export JAVA_HOME=/usr/lib/jvm/java-6-sun
 export PATH=$PATH:$JAVA_HOME
 ```
-make sure that ```ls -la /etc/alternatives/java``` point to your JDK.
+make sure that ```ls -la /etc/alternatives/java``` point to your Sun 6 JDK.
 
 ### Install Maven3. 
 It will be necessary for compilation
