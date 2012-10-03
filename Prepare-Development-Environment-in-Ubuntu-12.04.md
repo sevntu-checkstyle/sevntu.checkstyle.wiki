@@ -25,8 +25,7 @@ sudo apt-get install sun-java6-jdk sun-java6-source sun-java6-plugin
 export JAVA_HOME=/usr/lib/jvm/java-6-sun
 export PATH=$PATH:$JAVA_HOME
 ```
-make sure that ```ls -la /etc/alternatives/java``` point to your Sun 6 JDK.
-
+make sure that ```ls -la /etc/alternatives/java``` point to your Sun 6 JDK "/usr/lib/jvm/java-6-sun/jre/bin/java". If you have openJDK please expect problems with compilation in Eclispe for  "artifact  com.sun.tools 1.5.0 is missing"
 ### Install Maven3. 
 It will be necessary for compilation
 
