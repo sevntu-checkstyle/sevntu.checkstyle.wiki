@@ -53,7 +53,7 @@ sudo apt-get install mercurial
 
 
 ### Tools for convenient work
-1. "Open Terminal" for Nautilus file manager
+1. "Open Terminal" for Nautilus file manager. You will be able to open terminal from any folder(see it in context menu) in file-manager.
 ```
 sudo apt-get install nautilus-open-terminal
 ```
