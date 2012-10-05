@@ -42,6 +42,8 @@ $ git checkout master
 $ git pull upstream master
 ```
 
+ATTENTION: any time you lost of track of your code - launch "gitk" in source folder, UI application come up that will show all branches and history in pretty view. 
+
 11. Rebase **my-new-check** branch on top of the upstream master:
 ```
 $ git checkout my-new-check
