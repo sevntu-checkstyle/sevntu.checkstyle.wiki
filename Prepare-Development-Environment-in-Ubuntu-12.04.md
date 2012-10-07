@@ -45,6 +45,12 @@ It will be necessary for downloading main [Checkstyle](http://checkstyle.sourcef
 sudo apt-get install mercurial
 ```
 
+## Install CVS. 
+It will be necessary for downloading Checkstyle Eclipse plugin [Checkstyle-cs](http://eclipse-cs.sourceforge.net/) project and preparing patch.
+```
+sudo apt-get install cvs
+```
+
 ### Download Eclipse EE.
 1. Unpack Eclipse and launch
 2. So if you do not like the new look of Eclipse, select Window -> Preferences -> General -> Appearance and select “Classic” as the theme. And restart afterwards. Afterwards Eclipse should very similar to what you are used to.
