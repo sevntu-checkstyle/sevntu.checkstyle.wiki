@@ -13,7 +13,7 @@ Right click on the checkstyle project, choose “Run as/Run configurations”. D
 -Dtestinputs.dir=<PATH_TO_YOUR_LOCAL_REPO>/sevntu-checks/src/test/resources/com/github/sevntu/checkstyle
 -Dtestsrcs.dir=<PATH_TO_YOUR_LOCAL_REPO>/sevntu-checks/src/test/java/com/github/sevntu/checkstyle/checks
 ```
-**Attention**: change PATH_TO_YOUR_LOCAL_REPO to strict path on your filesystem.
+**Attention**: change <PATH_TO_YOUR_LOCAL_REPO> to strict path on your filesystem.
 
 Alternatively, you can open “Preferences/Java/Installed JREs”. Edit the used one and add to the default JVM arguments, that described above.
 
