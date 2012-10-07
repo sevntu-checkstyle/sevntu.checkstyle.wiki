@@ -8,17 +8,7 @@ cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs 
 ```
 4. Build 
 ```
-cd net.sf.eclipsecs.checkstyle
-mvn install
-cd ../net.sf.eclipsecs.core
-mvn install
-cd ../net.sf.eclipsecs.ui
-mvn install
-```
-5. Comment out all modules in file and install net.sf.eclipsecs.parent
-```
-cd ../net.sf.eclipsecs.parent
-Comment out all modules in pom.xml
+cd net.sf.eclipsecs.parent
 mvn install
 ```
 6. Compile SevNTU sources:
