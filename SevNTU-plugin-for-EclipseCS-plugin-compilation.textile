@@ -2,9 +2,10 @@ UNDER CONSTRUCTION !!!!!!!!!
 
 1. I presume that all pages before this you already done.
 
-3. Checkout latest tagged eclipse-cs sources (https://sourceforge.net/projects/eclipse-cs/develop).
+3. Checkout latest tagged eclipse-cs "sources":https://sourceforge.net/projects/eclipse-cs/develop .
+by latest release tag, list of tags could be seen "here":http://eclipse-cs.cvs.sourceforge.net/viewvc/eclipse-cs/net.sf.eclipsecs.core/pom.xml?view=log&pathrev=MAIN field "Sticky Tag:"
 ``` 
-cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r HEAD .
+cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_6_0 .
 ```
 4. Build 
 ```
