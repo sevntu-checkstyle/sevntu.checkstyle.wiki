@@ -4,7 +4,7 @@ UNDER CONSTRUCTION !!!!!!!!!
 
 3. Checkout latest tagged eclipse-cs sources (https://sourceforge.net/projects/eclipse-cs/develop).
 ``` 
-cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_6_0 .
+cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r HEAD .
 ```
 4. Build 
 ```
