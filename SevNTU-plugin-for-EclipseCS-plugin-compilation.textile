@@ -31,10 +31,8 @@ eclipsecs-sevntu-plugin
 9. Run Tests
 
 Open "Preferences/Java/Installed JREs". Edit the used one and add to the default JVM arguments
-```
--Dtestinputs.dir=${project_loc}/sevntu-checks/src/test/resources/com/github/sevntu/checkstyle
--Dtestsrcs.dir=${project_loc}/sevntu-checks/src/test/java/com/github/sevntu/checkstyle/checks
-```
+that described "here":http://checkstyle.hg.sourceforge.net/hgweb/checkstyle/checkstyle/file/tip/README-Eclipse.txt
+
 Alternatively right click on the checkstyle project, choose "Run as/Run configurations". Double-click on the Junit to create new run configuration. In tab "test" choose Junit4 runner. In tab "Arguments" add to the VM arguments.
 
 10. To create Plugin jar
