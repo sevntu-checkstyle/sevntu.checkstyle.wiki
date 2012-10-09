@@ -4,10 +4,11 @@ After finishing work under your new check you need format your code with Checkst
 
 **STEPS:**
 
-
+*Formatter*
 1. Use "this formatter":https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/sevntu-checks/CheckstyleFormatterForEclipse.xml which is approximate to origin Checkstyle format. Run Eclipse: **Windows -- Properties -- Java -- Code Style -- Formatter** and import it. Apply formatter on your code.
 
-2. As provided formatter isn't cover all Checkstyle requirements, this step represents the coverage of remaining cases.
+* Follow Checkstyle check configuration*
+1. Prerequisite, checkout checkstyle code, instruction is "here":https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Creation-patch-for-checkstyle first point, from this folder you will need suppress.xml, java.header, ... .
 
 2.1. **Right click** on project where you have written your check -- **Preferences -- Checkstyle -- 'Local Check Configurations' tab -- New**.
 
