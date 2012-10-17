@@ -13,5 +13,5 @@ Available pages:
 
 ***
 
-* [[Articles about Git Hub usage]] (in Russian)
+* [[Our publications]]
 * [[General workflow for developing code to be merged with pull-request|https://github.com/diaspora/diaspora/wiki/Git-Workflow]]
