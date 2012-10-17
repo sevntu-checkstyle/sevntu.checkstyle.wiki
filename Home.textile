@@ -1,6 +1,6 @@
 Welcome to the sevntu.checkstyle wiki!
 
-Information and News page: http://sevntu-checkstyle.github.com/sevntu.checkstyle/
+Information and News page: "http://sevntu-checkstyle.github.com/sevntu.checkstyle/":http://sevntu-checkstyle.github.com/sevntu.checkstyle/
 
 Available pages:
 * [[Prepare Development Environment in Ubuntu 12.04]]
