@@ -23,6 +23,8 @@ cd ../
 mvn clean install -f eclipse-pom.xml
 ```
 
+result plugin is here :
+<HOME>/.m2/repository/com/github/sevntu/checkstyle/eclipsecs-sevntu-plugin/1.6.0/eclipsecs-sevntu-plugin-1.6.0.jar
 
 7. That is all - now you are able to build Sevntu plugin for Eclipse checkstyle plugin
 Import "as Maven projects" in Eclipse workspace following projects for convenient work
