@@ -19,7 +19,8 @@ cd sevntu-checks
 mvn install
 cd ../eclipsecs-sevntu-plugin
 mvn install
-/sevntu.checkstyle$ mvn clean install -f eclipse-pom.xml
+cd ../
+mvn clean install -f eclipse-pom.xml
 ```
 
 
