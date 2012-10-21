@@ -25,7 +25,7 @@ $ git commit -m "commit message"
 ```
 $ git push origin my-new-check
 ```
-8. Repeat steps 5-7 till dev is complete.
+8. Repeat steps 5-7 till development is complete.
 
 9. Fetch upstream changes that were done by other contributors:
 ```
