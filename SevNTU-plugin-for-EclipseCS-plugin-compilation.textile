@@ -2,23 +2,27 @@ UNDER CONSTRUCTION !!!!!!!!!
 
 1. I presume that all pages before this you already done.
 
-3. Checkout latest tagged eclipse-cs "sources":https://sourceforge.net/projects/eclipse-cs/develop .
+2. Checkout latest tagged eclipse-cs "sources":https://sourceforge.net/projects/eclipse-cs/develop .
 by latest release tag, list of tags could be seen "here":http://eclipse-cs.cvs.sourceforge.net/viewvc/eclipse-cs/net.sf.eclipsecs.core/pom.xml?view=log&pathrev=MAIN field "Sticky Tag:", Example for v5_6_0:
 ``` 
 cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_6_0 .
 ```
-4. Build 
+3. Build 
 ```
 cd net.sf.eclipsecs.parent
 mvn install
 ```
-6. Compile SevNTU sources:
+
+4. Compile SevNTU sources:
 ```
-cd checkstyle-sevntu
+cd sevntu-checks
 mvn install
 cd ../eclipsecs-sevntu-plugin
 mvn install
+/sevntu.checkstyle$ mvn clean install -f eclipse-pom.xml
 ```
+
+
 7. That is all - now you are able to build Sevntu plugin for Eclipse checkstyle plugin
 Import "as Maven projects" in Eclipse workspace following projects for convenient work
 ```
