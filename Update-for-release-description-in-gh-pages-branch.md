@@ -1,0 +1,34 @@
+0. Clone your repository (if not cloned yet).
+
+1. Switch to gh-pages, repo, you might notices that you have only master branch checkouted. So checkout it from remote.
+```
+git checkout remotes/origin/gh-pages
+```
+
+2. Check that in folder you have only file of gh-pages branch
+
+3. Get latest changes from upstream repository
+```
+git pull upstream gh-pages
+```
+
+4. From current branch create additional branch that will have all your changes.
+```
+git checkout -b release-1-6-gh-pages
+git push origin release-1-6-gh-pages
+```
+
+5. Do changes to index.html.
+```
+git add index.html
+git status
+git commit -m "description for 1.6 was added"
+```
+
+6. push recent changes to your repository, in separate branch
+```
+git push origin release-1-6-gh-pages
+```
+
+7. Keep all your changes in separate branch at remote to let your mentor review them. You will send "Pull request" from your branch. 
+
