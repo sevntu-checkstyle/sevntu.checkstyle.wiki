@@ -6,6 +6,7 @@ Available pages:
 * [[Prepare Development Environment in Ubuntu 12.04]]
 * [[Before Development]]
 * [[Development workflow with Git: Fork, Branching, Commits, and Pull Request]]
+* [[Update for release description in gh pages branch]]
 * [[Java code Formater and Checkstyle configuration for development]]
 * [[Debuging, Launching UTs]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
