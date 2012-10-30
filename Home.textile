@@ -12,7 +12,6 @@ Available pages:
 * [[SevNTU plugin for EclipseCS plugin compilation]]
 * [[Test build creation]]
 * [[Creation patch for checkstyle]]
-* [[Release plugin to update site]]
 
 ***
 
