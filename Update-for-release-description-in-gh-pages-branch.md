@@ -30,5 +30,10 @@ git commit -m "description for 1.6 was added"
 git push origin release-1-6-gh-pages
 ```
 
-7. Keep all your changes in separate branch at remote to let your mentor review them. You will send "Pull request" from your branch. 
+7. Keep all your changes in separate branch at remote to let your mentor review them. You will send "Pull request" from your branch.
+
+8. After you "Pull request" is merged to main project, delete your branch from local and remote
+```
+git push origin --delete master-1-6-release
+```
 
