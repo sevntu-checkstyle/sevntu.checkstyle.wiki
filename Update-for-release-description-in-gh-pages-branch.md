@@ -1,8 +1,8 @@
 0. Clone your repository (if not cloned yet).
 
-1. Switch to gh-pages, repo, you might notices that you have only master branch checkouted. So checkout it from remote.
+1. Switch to gh-pages, you might notices that you have only master branch checkouted. But as you named branch as remote one it will switched to it.
 ```
-git checkout remotes/origin/gh-pages
+git checkout gh-pages
 ```
 
 2. Check that in folder you have only file of gh-pages branch
