@@ -1,4 +1,3 @@
-
 1. I presume that all pages before this you already done.
 
 2. Checkout latest tagged eclipse-cs "sources":https://sourceforge.net/projects/eclipse-cs/develop .
@@ -15,8 +14,6 @@ mvn install
 4. Compile SevNTU sources:
 ```
 cd sevntu-checks
-mvn install
-cd ../eclipsecs-sevntu-plugin
 mvn install
 cd ../
 mvn clean install -f eclipse-pom.xml
