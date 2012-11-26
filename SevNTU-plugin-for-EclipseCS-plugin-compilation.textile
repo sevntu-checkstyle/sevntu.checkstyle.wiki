@@ -1,4 +1,4 @@
-1. I presume that all pages before this you already done.
+1. I presume that all pages before this you already done, and you did changes to "sevntu-checks":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/master/sevntu-checks and "eclipsecs-sevntu-plugin":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/master/eclipsecs-sevntu-plugin projects.
 
 2. Checkout latest tagged eclipse-cs "sources":https://sourceforge.net/projects/eclipse-cs/develop .
 by latest release tag, list of tags could be seen "here":http://eclipse-cs.cvs.sourceforge.net/viewvc/eclipse-cs/net.sf.eclipsecs.core/pom.xml?view=log&pathrev=MAIN field "Sticky Tag:", Example for v5_6_0:
