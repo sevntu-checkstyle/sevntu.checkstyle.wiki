@@ -2,8 +2,8 @@ Main project: http://checkstyle.sourceforge.net/
 
 Please read perfect page from Checkstyle author about new check creation: http://checkstyle.sourceforge.net/writingchecks.html
 
-Read about Git: http://git-scm.com/book (first 3 chapters are mandatory to understand) 
-practice online without any instalation: http://try.github.com/
+Read about Git: http://git-scm.com/book (first 3 chapters are mandatory to understand).
+Practice online without any installation: http://try.github.com/
 
 Git briefly in images: http://marklodato.github.com/visual-git-guide/index-en.html
 
