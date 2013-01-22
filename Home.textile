@@ -5,6 +5,7 @@ Information and News page: "http://sevntu-checkstyle.github.com/sevntu.checkstyl
 Available pages:
 * [[Prepare Development Environment in Ubuntu 12.04]]
 * [[Before Development]]
+* [[Running Checkstyle Tree on Java files]]
 * [[Development workflow with Git: Fork, Branching, Commits, and Pull Request]]
 * [[Update for release description in gh pages branch]]
 * [[Java code Formater and Checkstyle configuration for development]]
