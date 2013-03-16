@@ -6,6 +6,8 @@ In Russian:
 
 [Checkstyle и Java. Поможет ли автоматическая инспекция кодa?](http://habrahabr.ru/post/154621/)
 
+[Как студенту может помочь участие в Open-source проекте](http://roman-ivanov.blogspot.com/2013/02/open-source.html)
+
 ***
 
 In English:
