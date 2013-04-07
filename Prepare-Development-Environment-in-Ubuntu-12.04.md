@@ -5,7 +5,7 @@
 2. Change fonts in GUI:
 Run GUI by command "git gui", If you do not like ugly font apply following
 ```
-sudo aptitude install tk8.5
+sudo apt-get install tk8.5
 sudo update-alternatives --config wish
 ```
 and pick /usr/bin/wish8.5
