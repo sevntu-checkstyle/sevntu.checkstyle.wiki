@@ -36,7 +36,7 @@ git push
 ```
 
 7. Copy eclipsecs-sevntu-plugin-X.X.X.jar to Eclipse folder instead of existing jar
-Copy sevntu.checkstyle/gh-pages/update-site/plugins/eclipsecs-sevntu-plugin_1.6.0.jar to <ECLIPSE_HOME>/plugins/eclipsecs-sevntu-plugin-X.X.X.jar, launch Eclipse and test your checks from Eclipse. If no problem is found send eclipsecs-sevntu-plugin-X.X.X.jar your mentor for review and testing.
+Copy sevntu.checkstyle/gh-pages/update-site/plugins/eclipsecs-sevntu-plugin_1.6.0.jar to {ECLIPSE_HOME}/plugins/eclipsecs-sevntu-plugin-X.X.X.jar, launch Eclipse and test your checks from Eclipse. If no problem is found send eclipsecs-sevntu-plugin-X.X.X.jar your mentor for review and testing.
 
 
 ***
