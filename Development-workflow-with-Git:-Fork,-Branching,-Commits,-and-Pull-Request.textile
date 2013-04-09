@@ -3,7 +3,7 @@
 
 2. Clone the **sevntu.checkstyle** project to your local machine (**username** - your Github user account name.):
 ```
-$ git clone git@github.com/USERNAME/sevntu.checkstyle.git
+$ git clone git@github.com:USERNAME/sevntu.checkstyle.git
 ```
 3. Configure remotes:
 ```
