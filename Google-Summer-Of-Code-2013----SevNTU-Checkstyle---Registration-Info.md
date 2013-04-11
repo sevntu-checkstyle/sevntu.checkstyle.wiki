@@ -22,7 +22,7 @@ Previously we had difficulty keeping constant interest of prominent students in 
 No
 
 ### If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
---
+
 
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
