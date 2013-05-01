@@ -10,6 +10,18 @@ sudo update-alternatives --config wish
 ```
 and pick /usr/bin/wish8.5
 
+Update your bash prompt to show git status:
+
+![screenshot](https://github.com/olivierverdier/zsh-git-prompt/raw/master/screenshot.png)
+
+For bash(works fine for Ubuntu): https://github.com/magicmonty/bash-git-prompt
+
+I do following update for /home/USER/.bash/gitprompt.sh :
+```
+PROMPT_START="$WHITE$Time12a $Yellow$PathShort$ResetColor"
+PROMPT_END=" $ "
+```
+
 ### Install Java Sun/Oracle
 1 Follow instructions from, chapter "Usage": https://github.com/flexiondotorg/oab-java6
 after Update repository
