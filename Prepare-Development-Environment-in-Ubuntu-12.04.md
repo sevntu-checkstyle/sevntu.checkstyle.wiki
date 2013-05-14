@@ -23,14 +23,14 @@ PROMPT_END=" $ "
 ```
 
 ### Install Java Sun/Oracle
-1 Follow instructions from, chapter "Usage": https://github.com/flexiondotorg/oab-java6
-after Update repository
+1 Register non-Oracle reporsitory
 ```
+sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 ```
 2 Install Sun Java6 JDK from Synaptic Package Manager. 
 ```
-sudo apt-get install sun-java6-jdk sun-java6-source sun-java6-plugin
+sudo apt-get install oracle-java6-installer
 ```
 3 Add to ~/.profile (execute the same, to define these variables in terminal)
 ```
