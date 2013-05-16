@@ -53,7 +53,10 @@ We forcing changes to your issue branch(our sand box) is not common branch, and 
 ```
 $ git push origin my-new-check --force
 ```
-14. Send a "Pull Request":http://help.github.com/send-pull-requests/.
+
+14. Created build for testing and send it to any mentor for testing.
+
+15. Only after all testing is done - Send a "Pull Request":http://help.github.com/send-pull-requests/.
 Attention: Please recheck that in your pull request you send only your changes, and no other changes!!
 Check it by command:
 ```
