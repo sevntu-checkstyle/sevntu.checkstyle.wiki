@@ -77,8 +77,8 @@ In detail, the main encouragement is a continuity of experience that I pass to s
 
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
-Aleksey Pesternikov (apesternikov@goo....com)
-Dmytro Voytenko (dvoytenko@goo....com)
+Aleksey Pesternikov (apesternikov@....net`)
+Dmytro Voytenko (dvoytenko@....net`)
 
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
