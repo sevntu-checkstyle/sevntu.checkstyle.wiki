@@ -1,6 +1,6 @@
 ### Install GIT
 
-1. Install Git in Ubuntu: http://help.github.com/linux-set-up-git/
+1. Install Git in Ubuntu: http://help.github.com/linux-set-up-git/, ssh connection setup is [here](https://help.github.com/articles/generating-ssh-keys).
 
 2. Change fonts in GUI:
 Run GUI by command "git gui", If you do not like ugly font apply following
