@@ -3,6 +3,7 @@
 1) Install Git in Ubuntu:
 ```
 sudo apt-get install git
+git config --global branch.autosetuprebase always
 ```
 
 Follow instructions at github to setup your username and ... : http://help.github.com/linux-set-up-git/, ssh connection setup is [here](https://help.github.com/articles/generating-ssh-keys).
