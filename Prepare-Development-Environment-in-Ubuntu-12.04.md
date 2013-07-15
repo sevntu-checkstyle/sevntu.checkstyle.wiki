@@ -30,8 +30,6 @@ sudo apt-get update
 ```
 2 Install Sun Java7 JDK: 
 ```
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update
 sudo apt-get install oracle-java7-installer
 ```
 3 Add to ~/.profile (execute the same, to define these variables in terminal)
