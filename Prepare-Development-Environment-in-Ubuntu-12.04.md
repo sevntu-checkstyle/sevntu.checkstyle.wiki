@@ -5,7 +5,7 @@
 sudo apt-get install git
 ```
 
-Follow instructions at github to : http://help.github.com/linux-set-up-git/, ssh connection setup is [here](https://help.github.com/articles/generating-ssh-keys).
+Follow instructions at github to setup your username and ... : http://help.github.com/linux-set-up-git/, ssh connection setup is [here](https://help.github.com/articles/generating-ssh-keys).
 
 2) Change fonts in git GUI:
 Run GUI by command "git gui", If you do not like ugly font apply following
