@@ -16,7 +16,9 @@ and pick /usr/bin/wish8.5
 
 For bash(works fine for Ubuntu): https://github.com/magicmonty/bash-git-prompt
 Follow instructions in its [README.md](https://github.com/magicmonty/bash-git-prompt/blob/master/README.md) file. 
+
 I recommend do following update for /home/%USER%/.bash/gitprompt.sh :
+
 find this lines
 ```
 PROMPT_START="$Yellow$PathShort$ResetColor"
