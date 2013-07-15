@@ -28,16 +28,18 @@ PROMPT_END=" $ "
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 ```
-2 Install Sun Java6 JDK from Synaptic Package Manager. 
+2 Install Sun Java7 JDK: 
 ```
-sudo apt-get install oracle-java6-installer
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java7-installer
 ```
 3 Add to ~/.profile (execute the same, to define these variables in terminal)
 ```
-export JAVA_HOME=/usr/lib/jvm/java-6-sun
+export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 export PATH=$PATH:$JAVA_HOME
 ```
-make sure that ```ls -la /etc/alternatives/java``` point to your Sun 6 JDK "/usr/lib/jvm/java-6-sun/jre/bin/java". If you have openJDK please expect problems with compilation in Eclispe for  "artifact  com.sun.tools 1.5.0 is missing"
+make sure that ```ls -la /etc/alternatives/java``` point to your Sun 7 JDK "/usr/lib/jvm/java-7-oracle/jre/bin/java". If you have openJDK please expect problems with compilation in Eclispe for  "artifact  com.sun.tools 1.5.0 is missing"
 ### Install Maven3. 
 It will be necessary for compilation
 
