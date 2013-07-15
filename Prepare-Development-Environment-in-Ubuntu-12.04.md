@@ -14,10 +14,10 @@ and pick /usr/bin/wish8.5
 
 ![screenshot](https://github.com/olivierverdier/zsh-git-prompt/raw/master/screenshot.png)
 
-For bash(works fine for Ubuntu): https://github.com/magicmonty/bash-git-prompt
+For bash(works fine for Ubuntu): https://github.com/magicmonty/bash-git-prompt .
 Follow instructions in its [README.md](https://github.com/magicmonty/bash-git-prompt/blob/master/README.md) file. 
 
-I recommend do following update for /home/%USER%/.bash/gitprompt.sh :
+After all instructions from README.md I recommend do following update for /home/%USER%/.bash/gitprompt.sh :
 
 find this lines
 ```
