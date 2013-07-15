@@ -30,13 +30,13 @@ PROMPT_START="$WHITE$Time12a $Yellow$PathShort$ResetColor"
 PROMPT_END=" $ "
 ```
 
-### Install Java Sun/Oracle
+### Install Java Oracle
 1 Register non-Oracle reporsitory
 ```
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 ```
-2 Install Sun Java7 JDK: 
+2 Install Oracle Java7 JDK: 
 ```
 sudo apt-get install oracle-java7-installer
 ```
