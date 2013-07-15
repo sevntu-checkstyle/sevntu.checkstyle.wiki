@@ -1,13 +1,13 @@
 ### Install GIT
 
-1. Install Git in Ubuntu:
+1) Install Git in Ubuntu:
 ```
 sudo apt-get install git
 ```
 
 Follow instructions at github to : http://help.github.com/linux-set-up-git/, ssh connection setup is [here](https://help.github.com/articles/generating-ssh-keys).
 
-2. Change fonts in git GUI:
+2) Change fonts in git GUI:
 Run GUI by command "git gui", If you do not like ugly font apply following
 ```
 sudo apt-get install tk8.5
@@ -15,7 +15,7 @@ sudo update-alternatives --config wish
 ```
 and pick /usr/bin/wish8.5
 
-3. Update your bash prompt to show git status:
+3) Update your bash prompt to show git status:
 
 ![screenshot](https://github.com/olivierverdier/zsh-git-prompt/raw/master/screenshot.png)
 
