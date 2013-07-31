@@ -2,7 +2,7 @@
 
 1) Install Git in Ubuntu:
 ```
-sudo apt-get install git
+sudo apt-get install git gitk
 git config --global branch.autosetuprebase always
 ```
 
