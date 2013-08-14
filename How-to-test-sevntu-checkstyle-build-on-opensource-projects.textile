@@ -31,6 +31,7 @@ Set yours directory and select projects:
 !https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/testing-in-eclipse/4.png!
 And one-by-one add git projects to working set:
 !https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/testing-in-eclipse/5.png!
-Finish:
 !https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/testing-in-eclipse/6.png!
+Finish:
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/testing-in-eclipse/7.png!
 That’s all. Use open-source to test your checks.
