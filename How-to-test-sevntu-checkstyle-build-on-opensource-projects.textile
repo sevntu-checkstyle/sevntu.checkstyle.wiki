@@ -6,10 +6,10 @@ cd ~/git
 ```
 Select any open-source projects on github.
 For example:
-https://github.com/eclipse/eclipse.platform.runtime.e4
-https://github.com/eclipse/egit
-https://github.com/hibernate/hibernate-orm
-https://github.com/SpringSource/spring-framework
+"https://github.com/eclipse/eclipse.platform.runtime.e4":https://github.com/eclipse/eclipse.platform.runtime.e4
+"https://github.com/eclipse/egit":https://github.com/eclipse/egit
+"https://github.com/hibernate/hibernate-orm":https://github.com/hibernate/hibernate-orm
+"https://github.com/SpringSource/spring-framework":https://github.com/SpringSource/spring-framework
 
 And clone them:
 ```
