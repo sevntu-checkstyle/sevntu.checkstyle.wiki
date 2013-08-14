@@ -40,6 +40,7 @@ Copy sevntu.checkstyle/gh-pages/update-site/plugins/eclipsecs-sevntu-plugin_X.X.
 
 8. Test your version of plugin in Eclipse - "manual":http://eclipse-cs.sourceforge.net/basic_creating_config.html , create configuration with only your Check, import required projects for testing, do not forget recheck that EclipseCS is activated on them in project properties.
 
+9. Test your build yourself on Opensource projects: "how to":https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/How-to-test-sevntu-checkstyle-build-on-opensource-projects
 ***
 
 Alternative way to create JAR for testing:
