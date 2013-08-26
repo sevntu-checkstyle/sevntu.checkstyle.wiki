@@ -5,3 +5,6 @@ Books:
 ["Refactoring: Improving the Design of Existing Code" Martin Fowler](http://www.amazon.com/Refactoring-Improving-Design-Existing-Code/dp/0201485672/ref=pd_sim_b_2)
 
 [ "Effective Java (2nd Edition)" Joshua Bloch](http://www.amazon.com/Effective-Java-Edition-Joshua-Bloch/dp/0321356683/ref=pd_sim_b_15)
+
+Articles:
+[Good Programming in 3 Simple Rules](http://chriskrycho.com/web/good-programming-in-3-simple-rules) [russian](http://habrahabr.ru/post/191426/)
