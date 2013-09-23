@@ -11,6 +11,7 @@ Available pages:
 * [[Java code Formater and Checkstyle configuration for development]]
 * [[Debuging, Launching UTs]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
+* [[How to test sevntu checkstyle build on opensource projects]]
 * [[Creation patch for checkstyle]]
 
 ***
