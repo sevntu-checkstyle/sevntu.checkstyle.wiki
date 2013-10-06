@@ -1,0 +1,19 @@
+h3. Installation
+
+# Download **sevntu-checkstyle-sonar-plugin-x.x.x.jar** from here: "sevntu-checkstyle-sonar-plugin":https://github.com/rdiachenko/sevntu.checkstyle/tree/gh-pages/sonar (right click > save as)
+# Copy this jar into **[SONAR_HOME]/extensions/plugins/ folder**
+# Restart your Sonar
+
+h3. Verification
+
+* In **Quality Profiles** tab create a new profile by importing "sevntu-checkstyle-sonar-plugin-x.x.x.xml":https://github.com/rdiachenko/sevntu.checkstyle/tree/gh-pages/sonar checkstyle configuration. Set profile as default
+
+!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_file_dialog.png!
+
+!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_create_dialog.png!
+
+!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_page.png!
+
+* Go to your profile. Configure current checks and/or activate new ones
+
+!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_profile_checks_list.png!

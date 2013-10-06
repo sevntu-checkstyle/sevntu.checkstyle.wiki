@@ -13,6 +13,8 @@ Available pages:
 * [[SevNTU plugin for EclipseCS plugin compilation]]
 * [[How to test sevntu checkstyle build on opensource projects]]
 * [[Creation patch for checkstyle]]
+* [[How to integrate sevntu checks into Sonar (user's guide)]]
+* [[How to integrate sevntu checks into Sonar (developer's guide)]]
 
 ***
 
