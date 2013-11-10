@@ -17,15 +17,15 @@ h3. Verify your check's integration
 
 * Open Sonar. In **Quality Profiles** tab create a new profile and set it as default.
 
-!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_profile_creation.png!
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_profile_creation.png!
 
 * Open profile and paste check's key or name into **Name/Key** field (E.g: com.github.sevntu.checkstyle.checks.sizes.LineLengthExtendedCheck (as a key) or Line Length Extended (as a name)):
 
-!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_searching_check_by_key.png!
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_searching_check_by_key.png!
 
 * Activate and configure your check:
 
-!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_check_activation_and_configuration.png!
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_check_activation_and_configuration.png!
 
 * Run this sonar's profile on your maven project, there shouldn't be any errors
 
@@ -38,16 +38,16 @@ $ mvn sonar:sonar -Dsonar.jdbc.url=jdbc:mysql://localhost:3306/sonarqube -Dsonar
 
 h3. When releasing sevntu-checkstyle-sonar-plugin project...
 
-* In **Quality Profiles** tab create a new profile by importing "sevntu-checkstyle-sonar-plugin-x.x.x.xml":https://github.com/rdiachenko/sevntu.checkstyle/tree/gh-pages/sonar checkstyle configuration. Set profile as default
+* In **Quality Profiles** tab create a new profile by importing "sevntu-checkstyle-sonar-plugin-x.x.x.xml":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/sonar checkstyle configuration. Set profile as default
 
-!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_file_dialog.png!
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_file_dialog.png!
 
-!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_create_dialog.png!
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_create_dialog.png!
 
 * Activate new checks which will be released
 
-!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_profile_checks_list.png!
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/sonar_profile_checks_list.png!
 
-* Export updated sevntu-checkstyle-sonar-plugin-x.x.x.xml "here":https://github.com/rdiachenko/sevntu.checkstyle/tree/gh-pages/sonar with replacing the old version (right click on 'Checkstyle' link, save as)
+* Export updated sevntu-checkstyle-sonar-plugin-x.x.x.xml "here":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/sonar with replacing the old version (right click on 'Checkstyle' link, save as)
 
-!https://raw.github.com/rdiachenko/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/export_sonar_profile.png!
+!https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/export_sonar_profile.png!
