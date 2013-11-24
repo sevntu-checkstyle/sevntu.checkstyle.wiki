@@ -15,6 +15,7 @@ Available pages:
 * [[Creation patch for checkstyle]]
 * [[How to integrate sevntu checks into Sonar (user's guide)]]
 * [[How to integrate sevntu checks into Sonar (developer's guide)]]
+* [[How to use SevNTU Checkstyle in Intellij IDEA]]
 
 ***
 
