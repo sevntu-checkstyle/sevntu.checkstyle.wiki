@@ -1,3 +1,5 @@
+**this instructions are ourdated, as Checkstyle project was moved to Github(https://github.com/checkstyle/checkstyle), so please use Issue tracker on Github and contribute by Pull Request **.
+
 the most recent info from Checkstyle project, "contributing page":http://checkstyle.sourceforge.net/contributing.html.
 
 
