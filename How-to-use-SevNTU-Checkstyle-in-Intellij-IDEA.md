@@ -1,11 +1,11 @@
 ###Table of Contents###
 
 
-- [Install CheckStyle-IDEA](https://github.com/VadimPanasiuk/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#install-checkstyle-idea)
-- [Download configuration file for CheckStyle-IDEA](https://github.com/VadimPanasiuk/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#download-configuration-file-for-checkstyle-idea)
-- [Config CheckStyle-IDEA](https://github.com/VadimPanasiuk/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#config-checkstyle-idea)
-- [Config Inspections](https://github.com/VadimPanasiuk/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#config-inspections)
-- [Run CheckStyle-IDEA](https://github.com/VadimPanasiuk/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#run-checkstyle-idea)
+- [Install CheckStyle-IDEA](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#install-checkstyle-idea)
+- [Download configuration file for CheckStyle-IDEA](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#download-configuration-file-for-checkstyle-idea)
+- [Config CheckStyle-IDEA](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#config-checkstyle-idea)
+- [Config Inspections](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#config-inspections)
+- [Run CheckStyle-IDEA](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/How-to-use-SevNTU-Checkstyle-in-Intellij-IDEA#run-checkstyle-idea)
 
 
 ###Install [CheckStyle-IDEA](http://plugins.jetbrains.com/plugin/1065)###
@@ -34,7 +34,7 @@
 
 ###Download configuration file for CheckStyle-IDEA###
 
-1) Download [ideacs-sevntu-extension-x.x.x.jar](https://github.com/VadimPanasiuk/sevntu.checkstyle/raw/gh-pages/maven2/com/github/sevntu/checkstyle/ideacs-sevntu-extension/1.9.0/ideacs-sevntu-extension-1.9.0.jar).
+1) Download [ideacs-sevntu-extension-x.x.x.jar](https://github.com/sevntu-checkstyle/sevntu.checkstyle/raw/gh-pages/maven2/com/github/sevntu/checkstyle/ideacs-sevntu-extension/1.9.0/ideacs-sevntu-extension-1.9.0.jar).
 
 2) Download [sevntu_checks.xml](https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/sonar/sevntu-checkstyle-sonar-plugin-1.9.0.xml) with all SevNTU checks with default configuration settings.
 
