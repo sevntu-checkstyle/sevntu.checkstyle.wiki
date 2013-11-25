@@ -6,7 +6,7 @@ h3. Installation
 
 h3. Verification
 
-* In **Quality Profiles** tab create a new profile by importing "sevntu-checkstyle-sonar-plugin-x.x.x.xml":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/sonar checkstyle configuration. Set profile as default
+* In **Quality Profiles** tab create a new profile by importing "sevntu-checkstyle-sonar-plugin-x.x.x.xml":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages checkstyle configuration. Set profile as default
 
 !https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_file_dialog.png!
 
