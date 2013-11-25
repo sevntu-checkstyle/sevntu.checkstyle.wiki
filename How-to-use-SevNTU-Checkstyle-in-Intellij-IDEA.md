@@ -34,9 +34,9 @@
 
 ###Download configuration file for CheckStyle-IDEA###
 
-1) Download [ideacs-sevntu-extension-x.x.x.jar](https://github.com/sevntu-checkstyle/sevntu.checkstyle/raw/gh-pages/maven2/com/github/sevntu/checkstyle/ideacs-sevntu-extension/1.9.0/ideacs-sevntu-extension-1.9.0.jar).
+1) Download [ideacs-sevntu-extension-x.x.x.jar](https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/maven2/com/github/sevntu/checkstyle/sevntu-checkstyle-idea-extension).
 
-2) Download [sevntu_checks.xml](https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/sonar/sevntu-checkstyle-sonar-plugin-1.9.0.xml) with all SevNTU checks with default configuration settings.
+2) Download [sevntu_checks.xml](https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/sevntu-checkstyle-default-configuration.xml) with all SevNTU checks with default configuration settings.
 
 ###Config CheckStyle-IDEA###
 
