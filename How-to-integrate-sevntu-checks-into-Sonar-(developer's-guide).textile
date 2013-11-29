@@ -38,7 +38,7 @@ $ mvn sonar:sonar -Dsonar.jdbc.url=jdbc:mysql://localhost:3306/sonarqube -Dsonar
 
 h3. When releasing sevntu-checkstyle-sonar-plugin project...
 
-* In **Quality Profiles** tab create a new profile by importing "sevntu-checkstyle-sonar-plugin-x.x.x.xml":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/sonar checkstyle configuration. Set profile as default
+* In **Quality Profiles** tab create a new profile by importing "sevntu-checkstyle-default-configuration.xml":https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml checkstyle configuration. Set profile as default
 
 !https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/sonar-checkstyle-images/import_sonar_profile_file_dialog.png!
 
