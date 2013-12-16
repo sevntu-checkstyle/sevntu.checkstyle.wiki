@@ -1,4 +1,4 @@
-h3. Create Sonar's rule for your check
+h3. Create SonarQube's rule for your check
 
 ```
 $ cd sevntu-checkstyle-sonar-plugin
