@@ -2,7 +2,7 @@ h3. Installation
 
 # Download **sevntu-checkstyle-sonar-plugin-x.x.x.jar** from here: "sevntu-checkstyle-sonar-plugin":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/sonar (right click > save as)
 # Copy this jar into **[SONAR_HOME]/extensions/plugins/ folder**
-# Restart your Sonar
+# Restart your SonarQube
 
 h3. Verification
 
