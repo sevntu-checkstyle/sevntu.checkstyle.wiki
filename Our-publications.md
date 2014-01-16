@@ -14,4 +14,4 @@ In Russian:
 
 In English:
 
- TODO :)
+[Custom Checkstyle’s checks integration into SonarQube] (http://architects.dzone.com/articles/custom-checkstyle%E2%80%99s-checks)
