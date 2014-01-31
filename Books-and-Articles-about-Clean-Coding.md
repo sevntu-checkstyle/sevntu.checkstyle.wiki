@@ -6,6 +6,8 @@ Books:
 
 [ "Effective Java (2nd Edition)" Joshua Bloch](http://www.amazon.com/Effective-Java-Edition-Joshua-Bloch/dp/0321356683/ref=pd_sim_b_15)
 
+["The CERT Oracle Secure Coding Standard for Java"](https://www.securecoding.cert.org/confluence/display/java/The+CERT+Oracle+Secure+Coding+Standard+for+Java)
+
 Articles:
 
 [Good Programming in 3 Simple Rules](http://chriskrycho.com/web/good-programming-in-3-simple-rules) [[russian](http://habrahabr.ru/post/191426/)]
