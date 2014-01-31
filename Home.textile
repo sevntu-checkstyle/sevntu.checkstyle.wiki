@@ -20,4 +20,5 @@ Available pages:
 ***
 
 * [[Our publications]]
+* [[Books and Articles about Clean Coding]]
 * [[General workflow for developing code to be merged with pull-request|https://github.com/diaspora/diaspora/wiki/Git-Workflow]]
