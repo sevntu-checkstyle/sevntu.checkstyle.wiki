@@ -8,6 +8,8 @@ Books:
 
 ["The CERT Oracle Secure Coding Standard for Java"](https://www.securecoding.cert.org/confluence/display/java/The+CERT+Oracle+Secure+Coding+Standard+for+Java)
 
+[" Java™ Coding Style Guide, Achut Reddy"](http://www.docshut.com/kynsxr/java-coding-style-by-achut-reddy.html)
+
 Articles:
 
 [Good Programming in 3 Simple Rules](http://chriskrycho.com/web/good-programming-in-3-simple-rules) [[russian](http://habrahabr.ru/post/191426/)]
