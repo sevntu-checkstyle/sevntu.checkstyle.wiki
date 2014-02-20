@@ -31,8 +31,8 @@ git push
 ```
 6.Do test deploy by scripts to test that all works fine:
 ```
-./deploy-eclipse.sh 
-./deploy-maven.sh 
+./deploy.sh --eclipse
+./deploy.sh --maven
 ```
 
 7. Copy eclipsecs-sevntu-plugin_X.X.X.jar to Eclipse folder instead of existing jar
