@@ -2,7 +2,7 @@ Author: Ilja Dubinin
 
 Go to directory with yours git repos:
 ```
-cd ~/git
+cd ~/git-opensource
 ```
 Select any open-source projects on github.
 For example:
