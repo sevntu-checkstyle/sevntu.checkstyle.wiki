@@ -34,6 +34,15 @@ GNU LESSER GENERAL PUBLIC LICENSE Version 2.1
 ### What is the URL for your Ideas list?
 http://sevntu-checkstyle.github.com/sevntu.checkstyle/gsoc-2013-ideas.html 
 
+Possible reasons why we failed:
+> Creating your list of project ideas should also be part of an ongoing long-term strategy, rather than a rushed act to meet the application deadline. Many organizations maintain such project lists year-round.
+
+from http://en.flossmanuals.net/GSoCMentoring/defining-a-project/
+
+> A link to your bug tracker does not an Ideas Page make. Put your best foot forward. In addition to a basic list, you might also consider providing links to relevant resources for mentors and students, particular FAQ entries, the timeline, etc
+
+from http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/
+
 ### What is the main development mailing list for your organization?
 each project has its own mailing list, as they are different:
 
