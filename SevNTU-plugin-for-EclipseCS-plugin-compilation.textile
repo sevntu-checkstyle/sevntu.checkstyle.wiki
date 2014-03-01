@@ -19,7 +19,7 @@ cd ../
 mvn clean install -f eclipse-pom.xml
 ```
 
-result plugin is here :
+result plugin jar is here :
 <HOME>/.m2/repository/com/github/sevntu/checkstyle/eclipsecs-sevntu-plugin/X.X.X/eclipsecs-sevntu-plugin_X.X.X.jar
 
 5. save all your changes in remote just in case.
