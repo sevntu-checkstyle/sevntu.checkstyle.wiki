@@ -12,7 +12,6 @@ Available pages:
 * [[Debuging, Launching UTs]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
 * [[How to test sevntu checkstyle build on opensource projects]]
-* [[Creation patch for checkstyle]]
 * [[How to integrate sevntu checks into SonarQubeTM (user's guide)]]
 * [[How to integrate sevntu checks into SonarQubeTM (developer's guide)]]
 * [[How to use SevNTU Checkstyle in Intellij IDEA]]
