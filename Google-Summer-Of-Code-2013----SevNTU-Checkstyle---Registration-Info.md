@@ -60,7 +60,7 @@ Eclipse-dsm-viewer: http://webchat.freenode.net/?channels=#eclipse-dsm-viewer
 
 
 ### Who will be your backup organization administrator?
-AlexandrBerezovsky
+Alexander Berezovsky
 
 
 ### What criteria did you use to select the mentors? Please be as specific as possible.
