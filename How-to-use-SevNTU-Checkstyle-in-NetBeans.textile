@@ -4,7 +4,7 @@
 
 3) Select '**Tools -> Options -> Miscellaneous -> Checkstyle**' in NetBeans IDE:
 
-!http://s7.postimg.org/cs337x2mz/Screenshot_18_01_14_18_31_49.png(Checkstyle Beans plugin)!
+!NetBeans_checkstyle_plugin.png(Checkstyle Beans plugin)!
 
 4) Click '**Add JAR/ZIP**' button in '**Classpath**' section. Select downloaded **sevntu-checks-X.X.X.jar**.
 
@@ -14,8 +14,11 @@
 
 You should have something like this:
 
-!http://s11.postimg.org/tv3f3ywhv/Screenshot_18_01_14_18_36_47.png(settings)!
+!NetBeans_checkstyle_plugin_02.png(settings)!
 
 7) Click 'OK' and you'll have working SevNTU Checks.
 
-!http://s24.postimg.org/q4z05jiad/warning.png(warning)!
+!NetBeans_checkstyle_in_action.png(warning)!
+file:///home/rivanov/java/git-others/sevntu.checkstyle.wiki/NetBeans_checkstyle_in_action.png
+file:///home/rivanov/java/git-others/sevntu.checkstyle.wiki/
+file:///home/rivanov/java/git-others/sevntu.checkstyle.wiki/NetBeans_checkstyle_plugin.png
