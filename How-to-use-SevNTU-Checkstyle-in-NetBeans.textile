@@ -1,3 +1,5 @@
+Author: "Baratali Izmailov":https://github.com/baratali
+
 1) Install "Checkstyle Beans":http://plugins.netbeans.org/plugin/3413/checkstyle-beans to NetBeans.("How to install a plugin to NetBeans?":http://wiki.netbeans.org/InstallingAPlugin)
 
 2) Download latest "sevntu-checks-X.X.X.jar":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/maven2/com/github/sevntu/checkstyle/sevntu-checks.
