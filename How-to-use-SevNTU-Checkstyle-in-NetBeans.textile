@@ -19,6 +19,3 @@ You should have something like this:
 7) Click 'OK' and you'll have working SevNTU Checks.
 
 !NetBeans_checkstyle_in_action.png(warning)!
-file:///home/rivanov/java/git-others/sevntu.checkstyle.wiki/NetBeans_checkstyle_in_action.png
-file:///home/rivanov/java/git-others/sevntu.checkstyle.wiki/
-file:///home/rivanov/java/git-others/sevntu.checkstyle.wiki/NetBeans_checkstyle_plugin.png
