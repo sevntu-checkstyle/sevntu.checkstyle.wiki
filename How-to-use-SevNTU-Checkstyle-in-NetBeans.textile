@@ -1,0 +1,21 @@
+1) Install "Checkstyle Beans":http://plugins.netbeans.org/plugin/3413/checkstyle-beans to NetBeans.("How to install a plugin to NetBeans?":http://wiki.netbeans.org/InstallingAPlugin)
+
+2) Download latest "sevntu-checks-X.X.X.jar":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/maven2/com/github/sevntu/checkstyle/sevntu-checks.
+
+3) Select '**Tools -> Options -> Miscellaneous -> Checkstyle**' in NetBeans IDE:
+
+!http://s7.postimg.org/cs337x2mz/Screenshot_18_01_14_18_31_49.png(Checkstyle Beans plugin)!
+
+4) Click '**Add JAR/ZIP**' button in '**Classpath**' section. Select downloaded **sevntu-checks-X.X.X.jar**.
+
+5) "Download":http://sevntu-checkstyle.github.io/sevntu.checkstyle/sevntu-checkstyle-default-configuration.xml configuration xml-file for all SevNTU Checks. You can modify or delete Checks in this file. If you already have Checkstyle configuration file, copy all SevNTU Checks to this file. SevNTU checks are <code><module name="CheckName"></code> tags in <code><module name="TreeWalker"></code> tag, so you need to copy/modify only them.
+
+6) Click '**Browse**' button in '**Configuration file**' section. Select downloaded configuration file **sevntu-checkstyle-default-configuration.xml** (or your updated Checkstyle configuration file).
+
+You should have something like this:
+
+!http://s11.postimg.org/tv3f3ywhv/Screenshot_18_01_14_18_36_47.png(settings)!
+
+7) Click 'OK' and you'll have working SevNTU Checks.
+
+!http://s24.postimg.org/q4z05jiad/warning.png(warning)!
