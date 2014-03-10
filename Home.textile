@@ -15,6 +15,7 @@ Available pages:
 * [[How to integrate sevntu checks into SonarQubeTM (user's guide)]]
 * [[How to integrate sevntu checks into SonarQubeTM (developer's guide)]]
 * [[How to use SevNTU Checkstyle in Intellij IDEA]]
+* [[How to use SevNTU Checkstyle in NetBeans]]
 
 ***
 
