@@ -10,6 +10,8 @@ In Russian:
 
 [Как студенту может помочь участие в Open-source проекте](http://roman-ivanov.blogspot.com/2013/02/open-source.html)
 
+[Сделайте этот мир прекрасней с помощью Intellij IDEA и дополнениями к CheckStyle!](http://vadimpanasiuk.blogspot.com/2014/03/intellij-idea-checkstyle-intellij-idea.html)
+
 ***
 
 In English:
