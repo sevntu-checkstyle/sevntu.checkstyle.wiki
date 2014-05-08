@@ -1,6 +1,6 @@
-1. do clone
-2. do compilation of eclipse-CS plugin (see another wiki page for this)
-3. update version in all files manually :( . Expected to update:
+1) do clone
+2) do compilation of eclipse-CS plugin (see another wiki page for this)
+3) update version in all files manually :( . Expected to update:
 ```
 eclipse-pom.xml
 eclipsecs-sevntu-plugin-feature/feature.xml
@@ -13,8 +13,8 @@ sevntu-checkstyle-maven-plugin/pom.xml
 sevntu-checkstyle-sonar-plugin/pom.xml
 update-site/pom.xml 
 ```
-4. launch "./deploy-all.sh", make sure that no "[ERROR]" in logs
-5. 
+4) launch "./deploy-all.sh", make sure that no "[ERROR]" in logs
+5) 
 ```
 cd gh-pages
 git config user.email "email@mail.ru"
@@ -49,3 +49,5 @@ update-site/content.jar
 update-site/features/com.github.sevntu.checkstyle.checks.feature_1.11.0.jar
 update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar 
 ```
+
+6) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
