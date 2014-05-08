@@ -1,5 +1,7 @@
 1) do clone
+
 2) do compilation of eclipse-CS plugin (see another wiki page for this)
+
 3) update version in all files manually :( . Expected to update:
 ```
 eclipse-pom.xml
@@ -13,7 +15,9 @@ sevntu-checkstyle-maven-plugin/pom.xml
 sevntu-checkstyle-sonar-plugin/pom.xml
 update-site/pom.xml 
 ```
+
 4) launch "./deploy-all.sh", make sure that no "[ERROR]" in logs
+
 5) 
 ```
 cd gh-pages
