@@ -7,7 +7,6 @@ Available pages:
 * [[Before Development]]
 * [[Running Checkstyle Tree on Java files in Eclipse]]
 * [[Development workflow with Git: Fork, Branching, Commits, and Pull Request]]
-* [[Release sevntu.checkstyle]]
 * [[Java code Formater and Checkstyle configuration for development]]
 * [[Debuging, Launching UTs]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
@@ -16,6 +15,10 @@ Available pages:
 * [[How to integrate sevntu checks into SonarQubeTM (developer's guide)]]
 * [[How to use SevNTU Checkstyle in Intellij IDEA]]
 * [[How to use SevNTU Checkstyle in NetBeans]]
+
+***
+
+* [[Release sevntu.checkstyle]]
 
 ***
 
