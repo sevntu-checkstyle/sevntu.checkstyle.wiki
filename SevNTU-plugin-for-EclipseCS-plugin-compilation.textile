@@ -1,9 +1,30 @@
 1. I presume that all pages before this you already done, and you did changes to "sevntu-checks":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/master/sevntu-checks and "eclipsecs-sevntu-plugin":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/master/eclipsecs-sevntu-plugin projects.
 
-2. Checkout latest tagged eclipse-cs "sources":https://sourceforge.net/projects/eclipse-cs/develop .
-by latest release tag, list of tags could be seen "here":http://eclipse-cs.cvs.sourceforge.net/viewvc/eclipse-cs/net.sf.eclipsecs.core/pom.xml?view=log&pathrev=MAIN field "Sticky Tag:", Example for v5_6_0:
+2. Checkout latest tagged eclipse-cs "sources":
 ``` 
-cvs -z3 -d:pserver:anonymous@eclipse-cs.cvs.sourceforge.net:/cvsroot/eclipse-cs co -r v5_6_0 .
+git clone git://git.code.sf.net/p/eclipse-cs/git eclipse-cs-git
+```
+2.1 Update before build (required for maven 3)
+Need to checkout to 5.7.0 release commit.
+```
+git checkout 14bf325112d62de6aadffe0a21bf6415305b0e77
+```
+do update for net.sf.eclipsecs.parent/pom.xml :
+```
+04:58 PM ~/java/git-others/eclipse-cs-git/net.sf.eclipsecs.parent [master ↓·1|✚ 1] $ git diff
+diff --git a/net.sf.eclipsecs.parent/pom.xml b/net.sf.eclipsecs.parent/pom.xml
+index 78882ca..b5f8dae 100644
+--- a/net.sf.eclipsecs.parent/pom.xml
++++ b/net.sf.eclipsecs.parent/pom.xml
+@@ -23,7 +23,7 @@
+     </modules>
+ 
+     <properties>
+-        <tycho-version>0.17.0</tycho-version>
++        <tycho-version>0.20.0</tycho-version>
+     </properties>
+ 
+     <scm>
 ```
 3. Build 
 ```
