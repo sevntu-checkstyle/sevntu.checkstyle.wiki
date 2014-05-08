@@ -1,4 +1,7 @@
 1) do clone
+```
+git clone https://github.com/sevntu-checkstyle/sevntu.checkstyle.git
+```
 
 2) do compilation of eclipse-CS plugin (see another wiki page for this)
 
