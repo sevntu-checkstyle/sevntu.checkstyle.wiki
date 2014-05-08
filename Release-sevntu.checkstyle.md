@@ -1,0 +1,51 @@
+1. do clone
+2. do compilation of eclipse-CS plugin (see another wiki page for this)
+3. update version in all files manually :( . Expected to update:
+```
+eclipse-pom.xml
+eclipsecs-sevntu-plugin-feature/feature.xml
+eclipsecs-sevntu-plugin-feature/pom.xml
+eclipsecs-sevntu-plugin/META-INF/MANIFEST.MF
+eclipsecs-sevntu-plugin/pom.xml
+sevntu-checks/pom.xml
+sevntu-checkstyle-idea-extension/pom.xml
+sevntu-checkstyle-maven-plugin/pom.xml
+sevntu-checkstyle-sonar-plugin/pom.xml
+update-site/pom.xml 
+```
+4. launch "./deploy-all.sh", make sure that no "[ERROR]" in logs
+5. 
+```
+cd gh-pages
+git config user.email "email@mail.ru"
+git add .
+git commit -m "binaries for 1.11.0 release"
+git push
+```
+
+Expected amount of updates for binaries:
+```
+maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.jar
+maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.jar.md5
+maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.jar.sha1
+maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.pom
+maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.pom.md5
+maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.pom.sha1
+maven2/com/github/sevntu/checkstyle/sevntu-checks/maven-metadata.xml
+maven2/com/github/sevntu/checkstyle/sevntu-checks/maven-metadata.xml.md5
+maven2/com/github/sevntu/checkstyle/sevntu-checks/maven-metadata.xml.sha1
+..ithub/sevntu/checkstyle/sevntu-checkstyle-idea-extension/1.11.0/sevntu-checkstyle-idea-extension-1.11.0.jar
+...b/sevntu/checkstyle/sevntu-checkstyle-idea-extension/1.11.0/sevntu-checkstyle-idea-extension-1.11.0.jar.md5
+.../sevntu/checkstyle/sevntu-checkstyle-idea-extension/1.11.0/sevntu-checkstyle-idea-extension-1.11.0.jar.sha1
+...ithub/sevntu/checkstyle/sevntu-checkstyle-idea-extension/1.11.0/sevntu-checkstyle-idea-extension-1.11.0.pom
+...b/sevntu/checkstyle/sevntu-checkstyle-idea-extension/1.11.0/sevntu-checkstyle-idea-extension-1.11.0.pom.md5
+.../sevntu/checkstyle/sevntu-checkstyle-idea-extension/1.11.0/sevntu-checkstyle-idea-extension-1.11.0.pom.sha1
+maven2/com/github/sevntu/checkstyle/sevntu-checkstyle-idea-extension/maven-metadata.xml
+maven2/com/github/sevntu/checkstyle/sevntu-checkstyle-idea-extension/maven-metadata.xml.md5
+maven2/com/github/sevntu/checkstyle/sevntu-checkstyle-idea-extension/maven-metadata.xml.sha1
+sonar/sevntu-checkstyle-sonar-plugin-1.11.0.jar
+update-site/artifacts.jar
+update-site/content.jar
+update-site/features/com.github.sevntu.checkstyle.checks.feature_1.11.0.jar
+update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar 
+```
