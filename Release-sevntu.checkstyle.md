@@ -57,4 +57,11 @@ update-site/features/com.github.sevntu.checkstyle.checks.feature_1.11.0.jar
 update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar 
 ```
 
-6) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
+6) do tagging for [master branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases): 
+```
+cd ../
+git tag -a 1.11.0 -m 'release 1.11.0'
+git push --tags
+```
+
+7) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
