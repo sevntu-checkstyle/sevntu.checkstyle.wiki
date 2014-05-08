@@ -64,4 +64,6 @@ git tag -a 1.11.0 -m 'release 1.11.0'
 git push --tags
 ```
 
-7) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
+7) Do update for new contributors in [README.textile](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/README.textile)
+
+8) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
