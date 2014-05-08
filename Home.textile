@@ -7,7 +7,7 @@ Available pages:
 * [[Before Development]]
 * [[Running Checkstyle Tree on Java files in Eclipse]]
 * [[Development workflow with Git: Fork, Branching, Commits, and Pull Request]]
-* [[Update for release description in gh pages branch]]
+* [[Release sevntu.checkstyle]]
 * [[Java code Formater and Checkstyle configuration for development]]
 * [[Debuging, Launching UTs]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
