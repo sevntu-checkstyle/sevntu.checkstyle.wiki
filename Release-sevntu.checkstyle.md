@@ -68,4 +68,4 @@ git push --tags
 
 8) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
 
-9) spread news in social networks (G+, twitter, blog, SourceForge RSS, ....)
+9) spread news in social networks (G+, twitter, blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), ....)
