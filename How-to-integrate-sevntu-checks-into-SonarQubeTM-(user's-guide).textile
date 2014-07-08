@@ -1,6 +1,6 @@
 h3. Installation
 
-# Download **sevntu-checkstyle-sonar-plugin-x.x.x.jar** from here: "sevntu-checkstyle-sonar-plugin":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/sonar (right click > save as)
+# Download **sevntu-checkstyle-sonar-plugin-x.x.x.jar** from https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sonar/sevntu-checkstyle-sonar-plugin-x.x.x.jar?raw=true
 # Copy this jar into **[SONAR_HOME]/extensions/plugins/ folder**
 # Please make sure that plugin will be owned the same user as other sonar plugins
 # Restart your SonarQube
