@@ -13,7 +13,7 @@ For example:
 
 And clone them:
 ```
-git clone https://github.com/SpringSource/spring-framework.git  && cd spring-framework && git checkout v3.1.3.RELEASE
+git clone https://github.com/SpringSource/spring-framework.git  && cd spring-framework && git checkout v3.1.3.RELEASE && cd ..
 git clone https://github.com/hibernate/hibernate-orm.git
 git clone https://github.com/eclipse/egit.git 
 git clone git://git.eclipse.org/gitroot/e4/eclipse.platform.runtime.e4.git
