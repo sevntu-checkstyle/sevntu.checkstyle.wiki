@@ -1,8 +1,8 @@
 Author: Ilja Dubinin
 
-Go to directory with yours git repos:
+Create directory with opensource git repos:
 ```
-cd ~/git-opensource
+mkdir -p ~/git-opensource-test-projects cd ~/git-opensource-test-projects
 ```
 Select any open-source projects on github.
 For example:
