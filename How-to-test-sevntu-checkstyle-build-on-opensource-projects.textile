@@ -2,7 +2,7 @@ Author: Ilja Dubinin
 
 Create directory with opensource git repos:
 ```
-mkdir -p ~/git-opensource-test-projects cd ~/git-opensource-test-projects
+mkdir -p ~/git-opensource-test-projects && cd ~/git-opensource-test-projects
 ```
 Select any open-source projects on github.
 For example:
