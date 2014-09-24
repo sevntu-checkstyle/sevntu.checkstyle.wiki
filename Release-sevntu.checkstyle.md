@@ -56,6 +56,9 @@ update-site/content.jar
 update-site/features/com.github.sevntu.checkstyle.checks.feature_1.11.0.jar
 update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar 
 ```
+WHERE IS MAVEN PLUGIN ??????
+
+5.1) update https://github.com/sevntu-checkstyle/checkstyle-samples to latest versions and make sure each of them works.
 
 6) do tagging for [master branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases): 
 ```
