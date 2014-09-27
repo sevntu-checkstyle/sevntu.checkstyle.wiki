@@ -59,6 +59,8 @@ update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar
 
 5.1) update https://github.com/sevntu-checkstyle/checkstyle-samples to latest versions and make sure each of them works.
 
+5.2) update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration for new Checks (it is used for Sonar and Ant configuration samples).
+
 6) do tagging for [master branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases): 
 ```
 cd ../
