@@ -27,7 +27,7 @@ cd gh-pages
 git config user.email "email@mail.ru"
 git add .
 git commit -m "binaries for 1.11.0 release"
-git push
+git push origin gh-pages
 ```
 
 Expected amount of updates for binaries:
