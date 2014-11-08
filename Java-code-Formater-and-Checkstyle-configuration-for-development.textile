@@ -12,7 +12,7 @@ After finishing work under your new check you need format your code with Checkst
 
 2.1. **Right click** on project where you have written your check -- **Preferences -- Checkstyle -- 'Local Check Configurations' tab -- New**.
 
-2.2. In opened dialog choose Type - **External Configuration File**. Write a Name of a new configuration. Browse Location: go to the Checkstyle project folder and choose "checkstyle_checks.xml":http://checkstyle.hg.sourceforge.net/hgweb/checkstyle/checkstyle/file/a485366ec8c3/checkstyle_checks.xml file. Download file and put in profile filesystem path. Press **Additional properties...** button:
+2.2. In opened dialog choose Type - **External Configuration File**. Write a Name of a new configuration. Browse Location: go to the Checkstyle project folder and choose "checkstyle_checks.xml":https://github.com/checkstyle/checkstyle/blob/master/checkstyle_checks.xml file. Download file and put in profile filesystem path. Press **Additional properties...** button:
 
 !https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-1.png!
  
