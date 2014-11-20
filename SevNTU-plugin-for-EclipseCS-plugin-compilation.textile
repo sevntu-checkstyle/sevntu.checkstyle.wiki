@@ -14,7 +14,7 @@ git checkout 6.1.0
 
 3. Build 
 ```
-cd eclipse-cs-git/net.sf.eclipsecs.parent
+cd net.sf.eclipsecs.parent
 mvn install
 ```
 
