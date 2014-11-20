@@ -4,32 +4,10 @@
 ``` 
 git clone git://git.code.sf.net/p/eclipse-cs/git eclipse-cs-git
 ```
-2.1 Update before build (required for maven 3)
-Need to checkout to 5.7.0 release commit.
-```
-cd eclipse-cs-git
-git checkout 14bf325112d62de6aadffe0a21bf6415305b0e77
-```
-do update for net.sf.eclipsecs.parent/pom.xml :
-```
-04:58 PM ~/java/git-others/eclipse-cs-git/net.sf.eclipsecs.parent [master ↓·1|✚ 1] $ git diff
-diff --git a/net.sf.eclipsecs.parent/pom.xml b/net.sf.eclipsecs.parent/pom.xml
-index 78882ca..b5f8dae 100644
---- a/net.sf.eclipsecs.parent/pom.xml
-+++ b/net.sf.eclipsecs.parent/pom.xml
-@@ -23,7 +23,7 @@
-     </modules>
- 
-     <properties>
--        <tycho-version>0.17.0</tycho-version>
-+        <tycho-version>0.20.0</tycho-version>
-     </properties>
- 
-     <scm>
-```
+
 3. Build 
 ```
-cd net.sf.eclipsecs.parent
+cd eclipse-cs-git/net.sf.eclipsecs.parent
 mvn install
 ```
 
