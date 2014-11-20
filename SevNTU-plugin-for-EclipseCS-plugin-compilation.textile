@@ -5,6 +5,13 @@
 git clone git://git.code.sf.net/p/eclipse-cs/git eclipse-cs-git
 ```
 
+2.1
+Checksout to latest stable version (in example case it is 6.1.0) : 
+```
+cd eclipse-cs-git
+git checkout 6.1.0
+```
+
 3. Build 
 ```
 cd eclipse-cs-git/net.sf.eclipsecs.parent
