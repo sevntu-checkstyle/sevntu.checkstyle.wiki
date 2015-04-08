@@ -5,7 +5,7 @@ There are 2 ways to show Checkstyle AST tree for a Java file:
 This is a simple plugin for Eclipse IDE which opens AST tree from right-click menu for selected Java resource.
 - GitHub repo: https://github.com/sevntu-checkstyle/checkstyle-ast-eclipse-viewer
 - Update site (link will not open in browser, use it in Eclipse): ```http://sevntu-checkstyle.github.io/checkstyle-ast-eclipse-viewer/update-site```
-Supported Eclipse versions: 3.8+
+Supported Eclipse versions: 3.8+ .[example of plugin installation](http://agile.csc.ncsu.edu/SEMaterials/tutorials/install_plugin/index_v35.html)
 
 ## **Checkstyle Built-in AST Viewer**
 
