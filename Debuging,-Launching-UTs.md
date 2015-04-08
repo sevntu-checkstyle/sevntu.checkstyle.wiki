@@ -1,4 +1,4 @@
-1) Clone code to your PC.
+1) Pleasr be sure that you did a fork from us. Clone your foked repo to your PC.
 
 2) Make sure that code is compilable from terminal, to do so please go to "sevntu-checks" folder and perform commmand "mvn install". Continue only if this passed without errors.
 
