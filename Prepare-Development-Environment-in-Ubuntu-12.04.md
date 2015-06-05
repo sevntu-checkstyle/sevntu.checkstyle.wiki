@@ -42,16 +42,21 @@ PROMPT_END=" $ "
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 ```
-2 Install Oracle Java7 JDK: 
-```
-sudo apt-get install oracle-java7-installer
-```
+
+2 Install Oracle Java8 JDK: 
+
+Download it from Oracle web site - http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+select either - jdk-8uXX-linux-x64.tar.gz (64bit) or jdk-8uXX-linux-i586.tar.gz (32bit)
+save it your Downloads folder (~\Downloads)
+unzip it: ```tar -xvf jdk-8u45-linux-x64.tar.gz```
+verify unzup : ```ls ~/Downloads/jdk1.8.0_45 ```
+
 3 Add to ~/.profile (execute the same, to define these variables in terminal)
 ```
-export JAVA_HOME=/usr/lib/jvm/java-7-oracle
-export PATH=$PATH:$JAVA_HOME
+export JAVA_HOME=~/Downloads/jdk1.8.0_45
+export PATH=$JAVA_HOME/bin:$PATH
 ```
-make sure that ```ls -la /etc/alternatives/java``` point to your Sun 7 JDK "/usr/lib/jvm/java-7-oracle/jre/bin/java". If you have openJDK please expect problems with compilation in Eclispe for  "artifact  com.sun.tools 1.5.0 is missing"
+
 ### Install Maven3. 
 It will be necessary for compilation
 
