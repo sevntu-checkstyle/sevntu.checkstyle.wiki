@@ -70,17 +70,6 @@ sudo apt-get install maven
 export PATH=/usr/share/maven/bin:$PATH
 ```
 
-### Install Mercurial.
-It will be necessary for downloading main [Checkstyle](http://checkstyle.sourceforge.net/contributing.html) project and preparing patch.
-```
-sudo apt-get install mercurial
-```
-
-### Install CVS.
-It will be necessary for downloading Checkstyle Eclipse plugin [Checkstyle-cs](http://eclipse-cs.sourceforge.net/) project and preparing patch.
-```
-sudo apt-get install cvs
-```
 
 ### Download Eclipse EE.
 1. Unpack Eclipse and launch
