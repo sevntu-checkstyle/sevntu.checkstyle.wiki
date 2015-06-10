@@ -14,7 +14,7 @@ $ git remote add upstream git://github.com/sevntu-checkstyle/sevntu.checkstyle.g
 ```
 $ git checkout -b my-new-check
 ```
-5. Develop on **my-new-check** branch only, but **Do not merge the upstream master with your development branch!!**
+5. Develop on **my-new-check** branch only, but **Do not merge my-new-check branch to the your master (as it should stay equal to upstream master)!!**
 
 6. Commit changes to **my-new-check** branch:
 ```
