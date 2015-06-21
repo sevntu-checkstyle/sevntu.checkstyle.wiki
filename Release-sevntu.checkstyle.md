@@ -5,7 +5,7 @@ git clone https://github.com/sevntu-checkstyle/sevntu.checkstyle.git
 
 2) do compilation of eclipse-CS plugin (see [SevNTU plugin for EclipseCS plugin compilation](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/SevNTU-plugin-for-EclipseCS-plugin-compilation))
 
-3) update version in all files manually :( . Expected to update:
+3) update version in all files manually :( . Expected to update - 10 files:
 ```
 eclipse-pom.xml
 eclipsecs-sevntu-plugin-feature/feature.xml
