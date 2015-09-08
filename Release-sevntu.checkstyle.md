@@ -24,8 +24,13 @@ update-site/pom.xml
 4.1) If no errors
 ```
 git add .
-git commit -m "version bump to 1.11"
+git commit -m "version bump to 1.11.0"
 git push origin
+```
+do tagging for [master branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases): 
+```
+git tag -a 1.11.0 -m 'release 1.11.0'
+git push --tags
 ```
 
 5) 
@@ -64,18 +69,10 @@ update-site/features/com.github.sevntu.checkstyle.checks.feature_1.11.0.jar
 update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar 
 ```
 
-5.1) update https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml#L6 , https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L16 , https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml#L16 to latest versions and make sure each of them works.
+6) update https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml#L6 , https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L16 , https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml#L16 to latest versions and make sure each of them works.
 
-5.2) update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration WITH ALL PROPERTIES WITH DEFAULT VALUES for new Checks (it is used for Sonar and Ant configuration samples).
+7) update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration WITH ALL PROPERTIES WITH DEFAULT VALUES for new Checks (it is used for Sonar and Ant configuration samples).
 
-6) do tagging for [master branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases): 
-```
-cd ../
-git tag -a 1.11.0 -m 'release 1.11.0'
-git push --tags
-```
-
-7) Do update for new contributors in [README.textile](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/README.textile)
 
 8) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
 
