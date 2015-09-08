@@ -21,6 +21,13 @@ update-site/pom.xml
 
 4) launch "./deploy-all.sh", make sure that no "[ERROR]" in logs
 
+4.1) If no errors
+```
+git add .
+git commit -m "version bump to 1.11"
+git push origin
+```
+
 5) 
 ```
 cd gh-pages
@@ -57,7 +64,7 @@ update-site/features/com.github.sevntu.checkstyle.checks.feature_1.11.0.jar
 update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar 
 ```
 
-5.1) update https://github.com/sevntu-checkstyle/checkstyle-samples to latest versions and make sure each of them works.
+5.1) update https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml#L6 , https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L16 , https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml#L16 to latest versions and make sure each of them works.
 
 5.2) update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration WITH ALL PROPERTIES WITH DEFAULT VALUES for new Checks (it is used for Sonar and Ant configuration samples).
 
