@@ -85,4 +85,4 @@ to latest versions and make sure each of them works.
 
 9) TODO for me: upload to maven central, [issue](https://github.com/sevntu-checkstyle/sevntu.checkstyle/issues/165), [howto](https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/Uploading-maven-plugin-to-maven-central)
 
-10) spread news in social networks (G+, twitter, blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
+10) spread news in social networks ([G+](https://plus.google.com/108692338295483568100/posts), [twitter](https://twitter.com/checkstyle_java), blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
