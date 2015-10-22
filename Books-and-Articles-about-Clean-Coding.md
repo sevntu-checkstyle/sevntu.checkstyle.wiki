@@ -12,6 +12,9 @@ Books:
 
 [ How To Write Unmaintainable Code. Ensure a job for life ;-)](https://www.thc.org/root/phun/unmaintain.html)
 
+
+[Writing Robust Java Code, The AmbySoft Inc. Coding Standards for Java](http://www.ambysoft.com/downloads/javaCodingStandards.pdf)
+
 Articles:
 
 [Good Programming in 3 Simple Rules](http://chriskrycho.com/web/good-programming-in-3-simple-rules) [[russian](http://habrahabr.ru/post/191426/)]
