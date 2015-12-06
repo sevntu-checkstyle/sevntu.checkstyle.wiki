@@ -5,14 +5,17 @@ After finishing work under your new check you need format your code with Checkst
 **STEPS:**
 
 *Formatter*
-1. Use "this formatter":https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/sevntu-checks/CheckstyleFormatterForEclipse.xml which is approximate to origin Checkstyle format. Run Eclipse: **Windows -- Properties -- Java -- Code Style -- Formatter** and import it. Apply formatter on your code.
+1. *ATTENTION*: THIS FORMATTER DOES NOT COVER ALL CASES. Use "this formatter":https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/sevntu-checks/CheckstyleFormatterForEclipse.xml which is approximate to origin Checkstyle format. Run Eclipse: **Windows -- Properties -- Java -- Code Style -- Formatter** and import it. Apply formatter on your code.
 
 * Follow Checkstyle check configuration*
 1. Prerequisite, checkout checkstyle code, instruction is "here":https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Creation-patch-for-checkstyle first point, from this folder you will need suppress.xml, java.header, ... .
 
 2.1. **Right click** on project where you have written your check -- **Preferences -- Checkstyle -- 'Local Check Configurations' tab -- New**.
 
-2.2. In opened dialog choose Type - **External Configuration File**. Write a Name of a new configuration. Browse Location: go to the Checkstyle project folder and choose "checkstyle_checks.xml":https://github.com/checkstyle/checkstyle/blob/master/checkstyle_checks.xml file. Download file and put in profile filesystem path. Press **Additional properties...** button:
+2.2. In opened dialog choose Type - **External Configuration File**. Write a Name of a new configuration. Browse Location: go to the Checkstyle project folder and choose "checkstyle_checks.xml" from latest release that eclipse-cs plugin is build "here":http://eclipse-cs.sourceforge.net/#!/releasenotes, example "for 6.11 release":https://raw.githubusercontent.com/checkstyle/checkstyle/checkstyle-6.11/config/checkstyle_checks.xml file.
+*ATTENTION*: in build system we use latest release of checkstyle, so your configuration in eclipse-cs is not guaranty of covering all violations, so usage of "mvn verify" command is still mandatory before PullRequest.
+
+Download file and put in profile filesystem path. Press **Additional properties...** button:
 
 !https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/wiki-pages-content/Checkstyle-format-images/Checkstyle-format-1.png!
  
