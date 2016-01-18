@@ -86,6 +86,7 @@ to latest versions and make sure each of them works.
 8) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
 
 8.1) close milestone, create new - https://github.com/sevntu-checkstyle/sevntu.checkstyle/milestones
+8.2) put a link to HTML release notes at github release notes - https://github.com/sevntu-checkstyle/sevntu.checkstyle/tags
 
 9) TODO for me: upload to maven central, [issue](https://github.com/sevntu-checkstyle/sevntu.checkstyle/issues/165), [howto](https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/Uploading-maven-plugin-to-maven-central)
 
