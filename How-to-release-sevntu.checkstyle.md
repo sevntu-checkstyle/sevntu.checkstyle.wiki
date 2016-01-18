@@ -76,6 +76,8 @@ https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-proje
 
 https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml#L16 
 
+https://github.com/checkstyle/checkstyle/blob/master/pom.xml#L199
+
 to latest versions and make sure each of them works.
 
 7) update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration WITH ALL PROPERTIES WITH DEFAULT VALUES for new Checks (it is used for Sonar and Ant configuration samples).
