@@ -87,6 +87,7 @@ to latest versions and make sure each of them works.
 
 8.1) close milestone, create new - https://github.com/sevntu-checkstyle/sevntu.checkstyle/milestones
 8.2) put a link to HTML release notes at github release notes - https://github.com/sevntu-checkstyle/sevntu.checkstyle/tags
+8.3) create PR to Checkstyle project to use new Checks at https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
 
 9) TODO for me: upload to maven central, [issue](https://github.com/sevntu-checkstyle/sevntu.checkstyle/issues/165), [howto](https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/Uploading-maven-plugin-to-maven-central)
 
