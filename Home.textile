@@ -9,6 +9,7 @@ Available pages:
 * [[Development workflow with Git: Fork, Branching, Commits, and Pull Request]]
 * [[Java code Formater and Checkstyle configuration for development]]
 * [[Debuging, Launching UTs]]
+* [[List of files that need to be updated for new field or new Check implementation]]
 * [[SevNTU plugin for EclipseCS plugin compilation]]
 * [[How to test sevntu checkstyle build on opensource projects]]
 * [[How to integrate sevntu checks into SonarQubeTM (user's guide)]]
