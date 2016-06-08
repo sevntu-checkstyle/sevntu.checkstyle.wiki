@@ -46,7 +46,7 @@ git commit -m "binaries for 1.11.0 release"
 git push origin gh-pages
 ```
 
-Expected amount of updates for binaries:
+Expected amount of changes(✚ 11…168), expected updates for binaries:
 ```
 maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.jar
 maven2/com/github/sevntu/checkstyle/sevntu-checks/1.11.0/sevntu-checks-1.11.0.jar.md5
