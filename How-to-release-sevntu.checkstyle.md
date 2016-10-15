@@ -5,6 +5,12 @@ git clone https://github.com/sevntu-checkstyle/sevntu.checkstyle.git
 
 2) do compilation of eclipse-CS plugin (see [SevNTU plugin for EclipseCS plugin compilation](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/SevNTU-plugin-for-EclipseCS-plugin-compilation))
 
+2.1) 
+Recheck if that is required to update version of eclipse-cs (make sure tag exists in eclpse-cs repo)
+- in travis.yml
+- in eclipsecs-sevntu-plugin/pom.xml
+
+
 3) update version in all files 
 Usage: `./pom-version-bump.sh OLD_VERSION NEW_VERSION`
 Example: `./pom-version-bump.sh 1.20.0 1.21.0`
