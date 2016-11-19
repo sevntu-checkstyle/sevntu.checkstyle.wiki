@@ -8,7 +8,7 @@ git clone https://github.com/sevntu-checkstyle/sevntu.checkstyle.git
 2.1) 
 Recheck if that is required to update version of eclipse-cs (make sure tag exists in eclpse-cs repo)
 - in [travis.yml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/.travis.yml#L8)
-- in [eclipsecs-sevntu-plugin/pom.xml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/eclipsecs-sevntu-plugin/pom.xml#L29)
+- in [eclipsecs-sevntu-plugin/pom.xml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/eclipsecs-sevntu-plugin/pom.xml#L21)
 
 
 3) update version in all files 
