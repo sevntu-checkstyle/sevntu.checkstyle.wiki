@@ -13,7 +13,9 @@
 7) eclispecs config - https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/eclipsecs-sevntu-plugin/src/com/github/sevntu/checkstyle/checks/YOUR_PACKAGE/checkstyle-metadata.xml
 
 8) new Check need to be applied to sevntu.checkstyle code and violations are fixed and provided as PR. Example: https://github.com/sevntu-checkstyle/sevntu.checkstyle/pull/423
+File: https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/sevntu-checks/sevntu-checks.xml
 
 9) new Check  need to be applied to checkstyle code and violations are fixed and provided as PR. Example: https://github.com/checkstyle/checkstyle/pull/2796
+file: https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
 
 10) default configuration with all default options https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml
