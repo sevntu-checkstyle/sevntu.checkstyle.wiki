@@ -80,15 +80,15 @@ update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar
 ```
 
 6) update:
-https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/ant-project/ivy.xml#L6 , 
+https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L6 , 
 
-https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/gradle-project/build.gradle#L16 , 
+https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L16 , 
 
-https://github.com/sevntu-checkstyle/checkstyle-samples/blob/master/maven-project/pom.xml#L16 
+https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml#L16 
 
-https://github.com/checkstyle/checkstyle/blob/master/pom.xml#L199
+https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L206
 
-https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/pom.xml#L16
+https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
 
 to latest versions and make sure each of them works.
 
