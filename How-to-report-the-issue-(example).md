@@ -1,9 +1,10 @@
-Download jars for launch (!!please use the latest versions!!):
+FYI, Download jars for launch (!!please use the latest versions!!):
 ```
 wget https://raw.githubusercontent.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/maven2/com/github/sevntu/checkstyle/sevntu-checks/1.23.1/sevntu-checks-1.23.1.jar
 wget https://downloads.sourceforge.net/project/checkstyle/checkstyle/7.5/checkstyle-7.5-all.jar
 ```
 
+HERE is content that is mandatory in issue description:
 ```
 $ cat config.xml 
 <?xml version="1.0"?>
