@@ -118,6 +118,22 @@ Make sure that settings.xml have sonatype credentials for sevntu-checkstyle fold
             <username>sevntu_checkstyle</username>
             <password>xxxxxxxxxxxx</password>
         </server>
+   </servers>
+    <profiles>
+      <profile>
+          <!-- "mvn deploy .... -Pgpg" to skip question for passphrase in build time
+               Use "gpg \-\-list-keys", "pub   1024D/C6EED5AA 2010-01-13"
+                    to get "gpg.keyname" in example it is  value "C6EED5AA"
+          -->
+          <id>gpg</id>
+          <properties>
+              <gpg.passphrase>devforce</gpg.passphrase>
+              <gpg.keyname>C6EED5AA</gpg.keyname>
+          </properties>
+      </profile>
+    </profiles>
+</settings>
+
 ```
 
 Run deployment to central: `$ ./deploy.sh --maven-central`
