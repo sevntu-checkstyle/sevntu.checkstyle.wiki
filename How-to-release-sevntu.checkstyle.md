@@ -127,7 +127,7 @@ Make sure that settings.xml have sonatype credentials for sevntu-checkstyle fold
           -->
           <id>gpg</id>
           <properties>
-              <gpg.passphrase>devforce</gpg.passphrase>
+              <gpg.passphrase>xxxxxxxxx</gpg.passphrase>
               <gpg.keyname>C6EED5AA</gpg.keyname>
           </properties>
       </profile>
