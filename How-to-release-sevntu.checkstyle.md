@@ -103,7 +103,7 @@ to latest versions and make sure each of them works.
 
 8.3) create PR to Checkstyle project to use new Checks at https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
 
-9) upload to maven central (INCOMPLETE)
+9) upload to maven central (partly manual)
 Make sure that settings.xml have sonatype credentials for sevntu-checkstyle folder on maven central
 ```
 <settings>
@@ -142,6 +142,6 @@ open https://oss.sonatype.org/#stagingRepositories
 login as sevntu_checkstyle
 
 find in table smth like "comgithubsevntu-checkstyle-1012"
-Select and press "Close"
+Select and press "Close", if not error happen then press "Release".
 
 10) spread news in social networks ([G+](https://plus.google.com/108692338295483568100/posts), [twitter](https://twitter.com/checkstyle_java), blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
