@@ -86,7 +86,7 @@ https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-proje
 
 https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml#L16 
 
-https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L206
+https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L208
 
 https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
 
