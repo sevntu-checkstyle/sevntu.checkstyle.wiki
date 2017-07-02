@@ -144,4 +144,7 @@ login as sevntu_checkstyle
 find in table smth like "comgithubsevntu-checkstyle-1012"
 Select and press "Close", if not error happen then press "Release".
 
-10) spread news in social networks ([G+](https://plus.google.com/108692338295483568100/posts), [twitter](https://twitter.com/checkstyle_java), blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
+10)
+recheck that jar appeared at [maven central](https://repo1.maven.org/maven2/com/github/sevntu-checkstyle/sevntu-checks/)
+
+11) spread news in social networks ([G+](https://plus.google.com/108692338295483568100/posts), [twitter](https://twitter.com/checkstyle_java), blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
