@@ -51,7 +51,7 @@ git push --tags
 5) 
 ```
 cd gh-pages
-git config user.email "email@mail.ru"
+#git config user.email "email@mail.ru"
 git add .
 git commit -m "binaries for $NEW_VERSION release"
 git push origin gh-pages
