@@ -84,18 +84,24 @@ update-site/features/com.github.sevntu.checkstyle.checks.feature_1.11.0.jar
 update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar 
 ```
 
-6) update:
-https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L6 , 
+6) update to latest versions and make sure each of them works:
 
-https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L16 , 
-
-https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml#L16 
+6.1) update projects that use custom maven repo:
 
 https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L208
 
 https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
 
-to latest versions and make sure each of them works.
+6.2)
+Do deploy to maven central. See instructions below and wait till artifacts appear in repository to avoid build failures.
+
+6.3) Update other configs for new version:
+
+https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L6 , 
+
+https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L16 , 
+
+https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml#L16 
 
 7) update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration WITH ALL PROPERTIES WITH DEFAULT VALUES for new Checks (it is used for Sonar and Ant configuration samples).
 
