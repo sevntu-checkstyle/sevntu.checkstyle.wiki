@@ -10,9 +10,12 @@ Recheck if that is required to update version of eclipse-cs (make sure tag exist
 - in [travis.yml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/.travis.yml#L23)
 - in [eclipsecs-sevntu-plugin/pom.xml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/eclipsecs-sevntu-plugin/pom.xml#L23)
 
+3.1) Setup version variables
+OLD_VERSION=1.20.0
+NEW_VERSION=1.21.0
 
-3) update version in all files 
-Usage: `./pom-version-bump.sh OLD_VERSION NEW_VERSION`
+3.2) update version in all files 
+Usage: `./pom-version-bump.sh $OLD_VERSION $NEW_VERSION`
 Example: `./pom-version-bump.sh 1.20.0 1.21.0`
 
 Expected to update - 10 files:
@@ -34,12 +37,12 @@ update-site/pom.xml
 4.1) If no errors
 ```
 git add .
-git commit -m "version bump to 1.11.0"
+git commit -m "version bump to $NEW_VERSION"
 git push origin
 ```
 do tagging for [master branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases): 
 ```
-git tag -a 1.11.0 -m 'release 1.11.0'
+git tag -a $NEW_VERSION -m 'release $NEW_VERSION'
 git push --tags
 ```
 
@@ -48,7 +51,7 @@ git push --tags
 cd gh-pages
 git config user.email "email@mail.ru"
 git add .
-git commit -m "binaries for 1.11.0 release"
+git commit -m "binaries for $NEW_VERSION release"
 git push origin gh-pages
 ```
 
