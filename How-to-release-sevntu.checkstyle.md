@@ -11,8 +11,10 @@ Recheck if that is required to update version of eclipse-cs (make sure tag exist
 - in [eclipsecs-sevntu-plugin/pom.xml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/eclipsecs-sevntu-plugin/pom.xml#L23)
 
 3.1) Setup version variables
+```
 OLD_VERSION=1.20.0
 NEW_VERSION=1.21.0
+```
 
 3.2) update version in all files 
 Usage: `./pom-version-bump.sh $OLD_VERSION $NEW_VERSION`
