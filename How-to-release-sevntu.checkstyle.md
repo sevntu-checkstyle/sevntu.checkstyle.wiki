@@ -88,7 +88,7 @@ update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar
 
 6.1) update projects that use custom maven repo:
 
-https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L208
+https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L223
 
 https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
 
