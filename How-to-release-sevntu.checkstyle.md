@@ -18,7 +18,7 @@ NEW_VERSION=1.21.0
 
 3.2) update version in all files 
 Usage: `./pom-version-bump.sh $OLD_VERSION $NEW_VERSION`
-Example: `./pom-version-bump.sh 1.20.0 1.21.0`
+
 
 Expected to update - 10 files:
 ```
