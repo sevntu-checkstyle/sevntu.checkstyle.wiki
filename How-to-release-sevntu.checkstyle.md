@@ -1,3 +1,8 @@
+Prerequisites) Install xmlstarlet.
+```
+sudo apt install xmlstarlet
+```
+
 1) do clone
 ```
 git clone https://github.com/sevntu-checkstyle/sevntu.checkstyle.git
@@ -42,7 +47,7 @@ update-site/pom.xml
 4.1) If no errors
 ```
 git add .
-git commit -m "version bump to $NEW_VERSION"
+git commit -m "config: version bump to $NEW_VERSION"
 git push origin
 ```
 do tagging for [master branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases): 
