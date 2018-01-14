@@ -19,6 +19,7 @@ mvn install
 
 4. Compile SevNTU sources:
 ```
+cd ..
 cd sevntu-checks
 mvn install
 cd ../
