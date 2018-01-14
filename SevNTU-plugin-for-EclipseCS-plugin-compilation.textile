@@ -14,7 +14,6 @@ git checkout 8.7.0
 
 3. Build 
 ```
-cd net.sf.eclipsecs.parent
 mvn install
 ```
 
