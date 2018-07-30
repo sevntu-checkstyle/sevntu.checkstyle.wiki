@@ -36,7 +36,7 @@
 
 1) Download latest sevntu-checkstyle-idea-extension-X.XX.X.jar from our [repository](https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/gh-pages/maven2/com/github/sevntu/checkstyle/sevntu-checkstyle-idea-extension).
 
-2) Download [checkstyle-default-configuration.xml](https://raw.github.com/sevntu-checkstyle/sevntu.checkstyle/gh-pages/sevntu-checkstyle-default-configuration.xml) with all SevNTU checks with default configuration settings.
+2) Download [sevntu-checks.xml](https://raw.githubusercontent.com/sevntu-checkstyle/sevntu.checkstyle/master/sevntu-checks/sevntu-checks.xml with all SevNTU checks with configuration settings this we use in our project ( use it only as example and adjust to your requirements)
 
 ###Config CheckStyle-IDEA###
 
