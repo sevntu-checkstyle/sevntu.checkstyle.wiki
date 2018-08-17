@@ -42,7 +42,7 @@ sevntu-checkstyle-sonar-plugin/pom.xml
 update-site/pom.xml 
 ```
 
-4) launch "./deploy-all.sh", make sure that no "[ERROR]" in logs
+4 ) launch "./deploy-all.sh", make sure that no "[ERROR]" in logs
 
 4.1) If no errors
 ```
