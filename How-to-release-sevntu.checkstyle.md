@@ -58,7 +58,8 @@ git push --tags
 
 5) 
 ```
-cd gh-pages
+cd /tmp/sevntu.checkstyle.gh/sevntu.checkstyle
+git checkout gh-pages
 #git config user.email "email@mail.ru"
 git add .
 git commit -m "binaries for $NEW_VERSION release"
