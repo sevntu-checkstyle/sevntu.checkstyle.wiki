@@ -126,12 +126,13 @@ Make sure that settings.xml have sonatype credentials for sevntu-checkstyle fold
 
 ```
 
+Come back to source folder `cd -`
 Run deployment to central: `$ ./deploy.sh --maven-central`
 
 open https://oss.sonatype.org/#stagingRepositories
 login as sevntu_checkstyle
 
-find in table smth like "comgithubsevntu-checkstyle-1012"
+WAIT for deploy completion, find in table smth like "comgithubsevntu-checkstyle-1012"
 Select and press "Close", if not error happen then press "Release".
 
 5.3)
