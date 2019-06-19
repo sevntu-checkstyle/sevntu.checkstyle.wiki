@@ -1,3 +1,8 @@
+ATTENTION: before release process, verify that 
+[ALL CIs](https://github.com/sevntu-checkstyle/sevntu.checkstyle) are finished and green.
+Regression testing on New Checks is activated only after merge to master.
+
+
 Prerequisites) Install xmlstarlet.
 ```
 sudo apt install xmlstarlet
