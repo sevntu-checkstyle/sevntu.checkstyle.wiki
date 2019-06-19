@@ -142,7 +142,7 @@ recheck that jar appeared at [maven central](https://repo1.maven.org/maven2/com/
 
 6.1) update projects that use custom maven repo:
 
-https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L223
+https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L204
 
 https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
 
