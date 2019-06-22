@@ -22,7 +22,8 @@ Recheck if that is required to update version of eclipse-cs (make sure tag exist
 
 3.1) Setup version variables
 ```
-OLD_VERSION=1.20.0
+OLD_VERSION=$(git describe --abbrev=0)
+echo $OLD_VERSION
 NEW_VERSION=1.21.0
 ```
 
