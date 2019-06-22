@@ -154,8 +154,6 @@ https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml
 
 6.3) Update other configs for new version:
 
-https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/.ci/travis.sh#L88
-
 https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L6 , 
 
 https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L16 , 
@@ -169,8 +167,6 @@ https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L206
 it should be the same as at 
 
 https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L19
-
-https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/.ci/travis.sh#L87
 
 
 7) ~update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration WITH ALL PROPERTIES WITH DEFAULT VALUES for new Checks (it is used for Sonar and Ant configuration samples).~ **Obsolete.**
