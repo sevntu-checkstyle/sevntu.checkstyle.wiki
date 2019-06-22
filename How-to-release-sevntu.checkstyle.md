@@ -139,7 +139,7 @@ open https://oss.sonatype.org/#stagingRepositories
 login as sevntu_checkstyle
 
 WAIT for deploy completion, find in table smth like "comgithubsevntu-checkstyle-1012"
-Select and press "Close", if not error happen then press "Release".
+Select and press "Close", if no error happen then press "Release" when button become enabled (could take few minutes).
 
 5.3)
 recheck that jar appeared at [maven central](https://repo1.maven.org/maven2/com/github/sevntu-checkstyle/sevntu-checks/)
