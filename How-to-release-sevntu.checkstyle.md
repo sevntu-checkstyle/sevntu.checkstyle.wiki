@@ -154,6 +154,8 @@ https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml
 
 6.3) Update other configs for new version:
 
+https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/.ci/travis.sh#L88
+
 https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L6 , 
 
 https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L16 , 
