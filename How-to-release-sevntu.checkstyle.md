@@ -176,4 +176,4 @@ it should be the same as at https://github.com/sevntu-checkstyle/sevntu.checksty
 8.3) create PR to Checkstyle project to use new Checks at https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
 
 
-9) spread news in social networks ([G+](https://plus.google.com/108692338295483568100/posts), [twitter](https://twitter.com/checkstyle_java), blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
+9) spread news in social networks, [twitter](https://twitter.com/checkstyle_java), blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
