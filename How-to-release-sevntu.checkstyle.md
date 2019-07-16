@@ -141,7 +141,14 @@ login as sevntu_checkstyle
 WAIT for deploy completion, find in table smth like "comgithubsevntu-checkstyle-1012"
 Select and press "Close", if no error happen then press "Release" when button become enabled (could take few minutes).
 
-5.3)
+5.3) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
+
+5.4) close milestone, create new - https://github.com/sevntu-checkstyle/sevntu.checkstyle/milestones
+
+5.5) put a link to HTML release notes at github release notes - https://github.com/sevntu-checkstyle/sevntu.checkstyle/tags
+
+
+5.6)
 recheck that jar appeared at [maven central](https://repo1.maven.org/maven2/com/github/sevntu-checkstyle/sevntu-checks/)
 
 6) update to latest versions and make sure each of them works:
@@ -172,13 +179,7 @@ https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks
 7) ~update https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/gh-pages/sevntu-checkstyle-default-configuration.xml to contains default configuration WITH ALL PROPERTIES WITH DEFAULT VALUES for new Checks (it is used for Sonar and Ant configuration samples).~ **Obsolete.**
 
 
-8) Do update to HTML page to describe changes - [Update for release description in gh pages branch](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch)
-
-8.1) close milestone, create new - https://github.com/sevntu-checkstyle/sevntu.checkstyle/milestones
-
-8.2) put a link to HTML release notes at github release notes - https://github.com/sevntu-checkstyle/sevntu.checkstyle/tags
-
-8.3) create PR to Checkstyle project to use new Checks at https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
+8) create PR to Checkstyle project to use new Checks at https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
 
 
 9) spread news in social networks, [twitter](https://twitter.com/checkstyle_java), blog, [SourceForge RSS](http://sourceforge.net/p/checkstyle/news/?source=navbar), [mail-list checkstyle announce](https://groups.google.com/forum/#!forum/checkstyle-announce), [mail-list sevntu-checkstyle](https://groups.google.com/forum/#!forum/sevntu-checkstyle), participated contributor could post articles to IT forums/blog about IT,....)
