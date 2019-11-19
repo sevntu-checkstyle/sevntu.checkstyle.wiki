@@ -36,7 +36,7 @@ Usage:
 ```
 
 
-Expected to update - 10 files:
+Expected to update - 9 files:
 ```
 eclipse-pom.xml
 eclipsecs-sevntu-plugin-feature/feature.xml
@@ -45,7 +45,6 @@ eclipsecs-sevntu-plugin/META-INF/MANIFEST.MF
 eclipsecs-sevntu-plugin/pom.xml
 sevntu-checks/pom.xml
 sevntu-checkstyle-idea-extension/pom.xml
-sevntu-checkstyle-maven-plugin/pom.xml
 sevntu-checkstyle-sonar-plugin/pom.xml
 update-site/pom.xml 
 ```
