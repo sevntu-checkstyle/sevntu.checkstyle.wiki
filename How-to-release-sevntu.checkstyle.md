@@ -20,6 +20,8 @@ Recheck if that is required to update version of eclipse-cs (make sure tag exist
 - in [travis.yml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/.ci/travis.sh#L17)
 - in [eclipsecs-sevntu-plugin/pom.xml](https://github.com/sevntu-checkstyle/sevntu.checkstyle/blob/master/eclipsecs-sevntu-plugin/pom.xml#L29)
 
+If there was change in eclipse-cs, please send PR for eclipse-cs update first, see [SevNTU plugin for EclipseCS plugin compilation](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/SevNTU-plugin-for-EclipseCS-plugin-compilation)
+
 3.1) Setup version variables
 ```
 OLD_VERSION=$(git describe --abbrev=0)
