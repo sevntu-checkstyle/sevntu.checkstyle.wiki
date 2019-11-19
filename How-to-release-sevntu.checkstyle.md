@@ -146,7 +146,7 @@ Select and press "Close", if no error happen then press "Release" when button be
 
 5.4) close milestone, create new - https://github.com/sevntu-checkstyle/sevntu.checkstyle/milestones
 
-5.5) put a link to HTML release notes at github release notes - https://github.com/sevntu-checkstyle/sevntu.checkstyle/tags
+5.5) put a link to HTML release notes at github release notes - https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases
 
 
 5.6)
