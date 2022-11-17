@@ -158,11 +158,13 @@ recheck that jar appeared at [maven central](https://repo1.maven.org/maven2/com/
 
 6) update to latest versions and make sure each of them works:
 
-6.1) update projects that use custom maven repo:
+6.1) update projects that use sevntu:
 
 https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L204
 
 https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
+
+https://github.com/checkstyle/eclipse-cs/edit/master/pom.xml#28
 
 6.3) Update other configs for new version:
 
