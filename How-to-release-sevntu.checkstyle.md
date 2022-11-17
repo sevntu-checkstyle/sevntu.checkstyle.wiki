@@ -151,8 +151,7 @@ Select and press "Close", if no error happen then press "Release" when button be
 
 5.4) close milestone, create new - https://github.com/sevntu-checkstyle/sevntu.checkstyle/milestones
 
-5.5) put a link to HTML release notes at github release notes - https://github.com/sevntu-checkstyle/sevntu.checkstyle/releases
-
+5.5) create release from tag - https://github.com/sevntu-checkstyle/sevntu.checkstyle/tags. Put a link to HTML release notes at github release notes - http://sevntu-checkstyle.github.io/sevntu.checkstyle/#1.XX.0
 
 5.6)
 recheck that jar appeared at [maven central](https://repo1.maven.org/maven2/com/github/sevntu-checkstyle/sevntu-checks/)
