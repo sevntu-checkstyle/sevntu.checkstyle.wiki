@@ -138,7 +138,7 @@ Make sure that settings.xml have sonatype credentials for sevntu-checkstyle fold
 Come back to source folder. Run deployment to central: 
 ```
 cd -
-$ ./deploy.sh --maven-central
+./deploy.sh --maven-central
 ```
 
 open https://oss.sonatype.org/#stagingRepositories
