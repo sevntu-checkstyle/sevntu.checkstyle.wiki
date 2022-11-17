@@ -67,6 +67,7 @@ git push --tags
 5) 
 ```
 cd /tmp/sevntu.checkstyle.gh/sevntu.checkstyle
+# change in .git/config origin to ssh protocol git@github.com:sevntu-checkstyle/sevntu.checkstyle.git
 git checkout gh-pages
 #git config user.email "email@mail.ru"
 git add .
@@ -134,8 +135,11 @@ Make sure that settings.xml have sonatype credentials for sevntu-checkstyle fold
 
 ```
 
-Come back to source folder `cd -`
-Run deployment to central: `$ ./deploy.sh --maven-central`
+Come back to source folder. Run deployment to central: 
+```
+cd -
+$ ./deploy.sh --maven-central
+```
 
 open https://oss.sonatype.org/#stagingRepositories
 login as sevntu_checkstyle
