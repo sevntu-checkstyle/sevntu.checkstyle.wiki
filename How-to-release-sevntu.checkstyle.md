@@ -103,18 +103,13 @@ update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar
 ```
 
 5.2) upload to maven central (partly manual)
-Make sure that settings.xml have sonatype credentials for sevntu-checkstyle folder on maven central
+Make sure that settings.xml have sonatype credentials for 'sevntu-checkstyle' folder on maven central (backup user is 'sevntu_checkstyle')
 ```
 <settings>
     <servers>
         <server>
-            <id>sonatype-nexus-snapshots</id>
-            <username>sevntu_checkstyle</username>
-            <password>xxxxxxxxxxxx</password>
-        </server>
-        <server>
             <id>sonatype-nexus-staging</id>
-            <username>sevntu_checkstyle</username>
+            <username>romanivanov</username>
             <password>xxxxxxxxxxxx</password>
         </server>
    </servers>
