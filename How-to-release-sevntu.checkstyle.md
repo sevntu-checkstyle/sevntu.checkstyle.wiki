@@ -123,6 +123,12 @@ mvn -e --no-transfer-progress clean install
 **Note:** Ensure there are no errors.
 
 2.5)
+Export the locally built eclipse-cs update site for the eclipse plugin build:
+```
+export ECLIPSECS_P2_REPO_URL="file:$(pwd)/net.sf.eclipsecs-updatesite/target/repository"
+```
+
+2.6)
 Back to sevntu.
 
 ```
