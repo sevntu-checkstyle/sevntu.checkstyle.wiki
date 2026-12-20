@@ -6,7 +6,7 @@ git clone git@github.com:checkstyle/eclipse-cs.git
 ```
 
 2.1
-Checksout to latest stable version https://github.com/checkstyle/eclipse-cs/tags (in example case it is 8.7.0) : 
+Checksout to latest stable version "tag":https://github.com/checkstyle/eclipse-cs/tags (in example case it is 8.7.0) : 
 ```
 cd eclipse-cs
 git checkout 8.7.0
