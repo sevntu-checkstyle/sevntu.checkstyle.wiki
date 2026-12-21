@@ -277,6 +277,18 @@ update-site/plugins/eclipsecs-sevntu-plugin_1.11.0.jar
 6.6)
 Do release notes to git ([old example](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Update-for-release-description-in-gh-pages-branch))
 
+Github token is required:
+```
+Repository access
+  This token has access to all repositories owned by you.
+User permissions
+  This token does not have any user permissions.
+Repository permissions
+    Read access to metadata
+    Read and Write access to actions
+```
+
+run
 ```
 GITHUB_TOKEN=$(cat ~/.m2/token-checkstyle.txt)
 
