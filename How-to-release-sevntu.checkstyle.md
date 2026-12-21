@@ -119,12 +119,6 @@ mvn clean install -f eclipse-pom.xml -Declipsecs.p2repo.url="$ECLIPSECS_P2_REPO_
 
 Ensure there is no Errors!!!
 
-2.6)
-Back to sevntu.
-
-```
-cd ../sevntu.checkstyle
-```
 
 3)
 Start updating all versions in Sevntu.
