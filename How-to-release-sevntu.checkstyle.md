@@ -341,7 +341,10 @@ https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks
 
 https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
 
+
 https://github.com/checkstyle/eclipse-cs/edit/master/pom.xml#28
+https://github.com/checkstyle/eclipse-cs/edit/master/net.sf.eclipsecs.target/net.sf.eclipsecs.target.target#L105
+
 
 https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L99
 
