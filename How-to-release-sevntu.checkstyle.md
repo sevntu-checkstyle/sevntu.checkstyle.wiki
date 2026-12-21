@@ -173,6 +173,20 @@ Deploy all projects.
 5)
 Start Uploading to Maven Central.
 
+Make sure you have `~/.m2/settings.xml`
+```
+$ cat ~/.m2/settings.xml 
+<settings>
+  <servers>
+    <server>
+      <id>central</id>
+      <username>B...H</username>
+      <password>eF.....O6</password>
+    </server>
+  </servers>
+</settings>
+```
+
 5.1)
 Deploy.
 
@@ -181,21 +195,10 @@ Deploy.
 ```
 
 5.2)
-To finish publishing visit https://central.sonatype.com/publishing/deployments with creds for "sevntu_xxxxx"
----old--- Open https://oss.sonatype.org/#stagingRepositories and login using sevntu credentials.
-
-WAIT for deploy completion, find in table smth like "comgithubsevntu-checkstyle-1012"
-(should be nearly instant) and ensure there are no errors.
-
-5.3)
-Select and press "Close".
-
-**Note:** Make sure that there are no errors by selecting the sevntu release, and clicking on
-the Activity sub-tab. The list of activities should end with "Repository closed" with a green
-check. There should also be no error counter next to the sevntu release.
-
-5.4)
-Press "Release" when button become enabled (could take few minutes).
+To finish publishing visit https://central.sonatype.com/publishing/deployments 
+with creds for "sevntu_xxxxx"
+Few few minutes 3 artifacts from "Publishing"(blue) should be "Published"(green).
+Arifacts at https://repo1.maven.org/maven2/com/github/sevntu-checkstyle/sevntu-checks/ shows up far later. 
 
 6)
 Complete release process in Git.
