@@ -296,6 +296,8 @@ git commit -m "doc: add release notes for $NEW_VERSION"
 git push origin gh-pages
 ```
 
+Validate rendering: https://sevntu-checkstyle.github.io/sevntu.checkstyle/
+
 7)
 Complete the remaining manually activities.
 
