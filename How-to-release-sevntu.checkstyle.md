@@ -347,10 +347,10 @@ https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-ant-pr
 8.3)
 update checkstyle version of sevntu in 
 
-https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L206
+https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L218
 it should be the same as at 
 
-https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L19
+https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L23
 
 9) create PR to Checkstyle project to use new Checks at https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
 
