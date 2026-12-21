@@ -86,47 +86,38 @@ git reset --hard origin/master
 Identify, clone and compile the necessary version of Eclipse-CS plugin
 (taken from [SevNTU plugin for EclipseCS plugin compilation](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/SevNTU-plugin-for-EclipseCS-plugin-compilation))
 
-2.1)
-Set necessary Eclipse-CS version.
-
+2.1 Pick the eclipse-cs tag matching this repo
 ```
 cd sevntu-checks
-ECLIPSE_CS_VERSION=$(mvn -e --no-transfer-progress -q -Dexec.executable='echo' \
-  -Dexec.args='${checkstyle.eclipse-cs.version}' --non-recursive \
-  org.codehaus.mojo:exec-maven-plugin:1.3.1:exec)
-echo "Necessary Eclipse-CS Version:"$ECLIPSE_CS_VERSION
+ECLIPSECS_TAG_NAME=$(grep "eclipsecs.version" ../eclipsecs-sevntu-plugin/pom.xml \
+  | head -n 1 | sed -E "s/<(\w|\.|\/)*>//g" | tr -d '[:space:]' | sed "s/-SNAPSHOT//")
+echo "eclipse-cs tag: $ECLIPSECS_TAG_NAME"
+cd ..
 ```
 
-2.2)
-Leave sevntu.
-
-```
-cd ../..
-```
-
-2.3)
-Prep Eclipse-CS.
-
-```
-git clone git@github.com:checkstyle/eclipse-cs.git
-cd eclipse-cs
+2.2 Checkout latest tagged eclipse-cs "sources":
+``` 
+rm -rf .ci-temp/eclipse-cs
+git clone --branch "$ECLIPSECS_TAG_NAME" --single-branch --depth 2 \
+  git@github.com:checkstyle/eclipse-cs.git .ci-temp/eclipse-cs
 ```
 
-2.4)
-Clone, checkout, compile, and install Eclipse-CS.
 
+2.3 Build eclipse-cs
 ```
-git checkout $ECLIPSE_CS_VERSION
-mvn -e --no-transfer-progress clean install -Dcheckstyle.skip=true
+(cd .ci-temp/eclipse-cs && mvn install -Dcheckstyle.skip=true)
+export ECLIPSECS_P2_REPO_URL="file:$(pwd)/.ci-temp/eclipse-cs/net.sf.eclipsecs-updatesite/target/repository"
 ```
 
-**Note:** Ensure there are no errors.
+2.4 Compile SevNTU sources:
+```
+cd sevntu-checks
+mvn install
+cd ../
+mvn clean install -f eclipse-pom.xml -Declipsecs.p2repo.url="$ECLIPSECS_P2_REPO_URL"
+```
 
-2.5)
-Export the locally built eclipse-cs update site for the eclipse plugin build:
-```
-export ECLIPSECS_P2_REPO_URL="file:$(pwd)/net.sf.eclipsecs-updatesite/target/repository"
-```
+Ensure there is no Errors!!!
 
 2.6)
 Back to sevntu.
