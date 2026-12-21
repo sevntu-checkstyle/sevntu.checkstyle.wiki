@@ -181,7 +181,8 @@ Deploy.
 ```
 
 5.2)
-Open https://oss.sonatype.org/#stagingRepositories and login using sevntu credentials.
+To finish publishing visit https://central.sonatype.com/publishing/deployments with creds for "sevntu_xxxxx"
+---old--- Open https://oss.sonatype.org/#stagingRepositories and login using sevntu credentials.
 
 WAIT for deploy completion, find in table smth like "comgithubsevntu-checkstyle-1012"
 (should be nearly instant) and ensure there are no errors.
