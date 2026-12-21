@@ -322,11 +322,22 @@ recheck that jar appeared at [maven central](https://repo1.maven.org/maven2/com/
 
 8) update to latest versions and make sure each of them works:
 
-8.1) update projects that use sevntu:
+8.1)
 
 Use commit message `config: upgrade sevntu to 1.44.1`
 
+update sevntu version
+
 https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L204
+
+update checkstyle version of sevntu in 
+
+https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L218
+it should be the same as at 
+
+https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L23
+
+8.2) update projects that use sevntu:
 
 https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L16
 
@@ -334,7 +345,7 @@ https://github.com/checkstyle/eclipse-cs/edit/master/pom.xml#28
 
 https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L99
 
-8.2) Update other configs for new version:
+8.3) Update other configs for new version:
 
 https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L6 , 
 
@@ -344,13 +355,6 @@ https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-projec
 
 https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-ant-project/pom.xml#L16 
 
-8.3)
-update checkstyle version of sevntu in 
-
-https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L218
-it should be the same as at 
-
-https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L23
 
 9) create PR to Checkstyle project to use new Checks at https://github.com/checkstyle/checkstyle/blob/master/config/checkstyle_sevntu_checks.xml
 
