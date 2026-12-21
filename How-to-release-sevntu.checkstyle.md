@@ -280,12 +280,12 @@ Do release notes to git ([old example](https://github.com/sevntu-checkstyle/sevn
 ```
 GITHUB_TOKEN=$(cat ~/.m2/token-checkstyle.txt)
 
-java -jar ~/release/contribution/releasenotes-builder/target/releasenotes-builder-1.0-all.jar \
-  -localRepoPath ~/release/sevntu.checkstyle \
+java -jar ~/github/checkstyle/contribution/releasenotes-builder/target/releasenotes-builder-1.0-all.jar \
+  -localRepoPath ~/github/sevntu-checkstyle/sevntu.checkstyle \
   -remoteRepoPath sevntu-checkstyle/sevntu.checkstyle \
   -startRef $OLD_VERSION -releaseNumber $NEW_VERSION \
   -githubAuthToken $GITHUB_TOKEN -generateXdoc -xdocTemplate \
-  ~/release/sevntu.checkstyle/sevntu_xdoc_freemarker.template \
+  ~/github/sevntu-checkstyle/sevntu.checkstyle/sevntu_xdoc_freemarker.template \
   -outputLocation ../
 
 sed -i "/<h2> New and noteworthy<\/h2>/r ../xdoc.xml" index.html
