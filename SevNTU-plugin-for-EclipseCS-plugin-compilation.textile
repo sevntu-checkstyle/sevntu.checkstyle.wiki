@@ -1,29 +1,34 @@
 1. I presume that all pages before this you already done, and you did changes to "sevntu-checks":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/master/sevntu-checks and "eclipsecs-sevntu-plugin":https://github.com/sevntu-checkstyle/sevntu.checkstyle/tree/master/eclipsecs-sevntu-plugin projects.
 
-2. Checkout latest tagged eclipse-cs "sources":
+2.1 Pick the eclipse-cs tag matching this repo
+```
+cd sevntu-checks
+ECLIPSECS_TAG_NAME=$(grep "eclipsecs.version" ../eclipsecs-sevntu-plugin/pom.xml \
+  | head -n 1 | sed -E "s/<(\w|\.|\/)*>//g" | tr -d '[:space:]' | sed "s/-SNAPSHOT//")
+echo "eclipse-cs tag: $ECLIPSECS_TAG_NAME"
+cd ..
+```
+
+2.2 Checkout latest tagged eclipse-cs "sources":
 ``` 
-git clone git@github.com:checkstyle/eclipse-cs.git
+rm -rf .ci-temp/eclipse-cs
+git clone --branch "$ECLIPSECS_TAG_NAME" --single-branch --depth 2 \
+  git@github.com:checkstyle/eclipse-cs.git .ci-temp/eclipse-cs
 ```
 
-2.1
-Checksout to latest stable version "tag":https://github.com/checkstyle/eclipse-cs/tags (in example case it is 8.7.0) : 
-```
-cd eclipse-cs
-git checkout 8.7.0
-```
 
-3. Build 
+3. Build eclipse-cs
 ```
-mvn install
+(cd .ci-temp/eclipse-cs && mvn install -Dcheckstyle.skip=true)
+export ECLIPSECS_P2_REPO_URL="file:$(pwd)/.ci-temp/eclipse-cs/net.sf.eclipsecs-updatesite/target/repository"
 ```
 
 4. Compile SevNTU sources:
 ```
-cd ..
 cd sevntu-checks
 mvn install
 cd ../
-mvn clean install -f eclipse-pom.xml
+mvn clean install -f eclipse-pom.xml -Declipsecs.p2repo.url="$ECLIPSECS_P2_REPO_URL"
 ```
 
 result plugin jar is here :
