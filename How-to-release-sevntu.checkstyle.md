@@ -117,7 +117,7 @@ Clone, checkout, compile, and install Eclipse-CS.
 
 ```
 git checkout $ECLIPSE_CS_VERSION
-mvn -e --no-transfer-progress clean install
+mvn -e --no-transfer-progress clean install -Dcheckstyle.skip=true
 ```
 
 **Note:** Ensure there are no errors.
